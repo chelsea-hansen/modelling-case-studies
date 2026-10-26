@@ -477,6 +477,14 @@ Setting: England and Wales, United Kingdom.
 Davies et al. (2020). *The Lancet Public Health*.  
 Setting: United Kingdom.
 
+**[The US COVID-19 and Influenza Scenario Modeling Hubs: Delivering long-term projections to guide policy](https://doi.org/10.1016/j.epidem.2023.100738)**  
+Loo et al. (2024). *Epidemics*.  
+Setting: United States.
+
+**[Evaluation of the US COVID-19 Scenario Modeling Hub for informing pandemic response under uncertainty](https://doi.org/10.1038/s41467-023-42680-x)**  
+Howerton et al. (2023). *Nature Communications*.  
+Setting: United States.
+
 </details>
 
 <details>

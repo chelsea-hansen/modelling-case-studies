@@ -47,6 +47,10 @@ Publisher records, PubMed and publisher/repository full texts were used to check
 
 ## Editorial changes
 
+- Added Howerton et al. (2023), [Evaluation of the US COVID-19 Scenario Modeling Hub for informing pandemic response under uncertainty](https://www.nature.com/articles/s41467-023-42680-x), DOI 10.1038/s41467-023-42680-x. Published 20 November 2023, Nature Communications 14:7260; publisher open access. This primary evaluation of multi-model transmission scenario projections and ensemble performance supporting US pandemic response complements Loo's operational account. Used the final journal article, not the earlier preprint with a different title.
+
+- Added Loo et al. (2024), DOI 10.1016/j.epidem.2023.100738, under COVID-19 following curator feedback. [Publisher open access](https://www.sciencedirect.com/science/article/pii/S1755436523000749) and [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12444780/) confirm access. This paper documents the operational multi-model scenario and policy process, including influenza, and is listed once.
+
 - Added four rotavirus transmission-modelling studies following curator approval: Pitzer (2019), Asare (2024 and 2026), and Park (2017). All link to legal full texts in PMC; none is a preprint. They address an additional vaccine dose in Malawi, alternative dosing schedules in Ghana, vaccine switching in Navrongo, Ghana, and vaccine introduction and coverage in Maradi, Niger, respectively.
 
 | Rotavirus entry | DOI | Full-text evidence / route |
