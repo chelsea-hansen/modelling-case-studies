@@ -1,0 +1,188 @@
+{
+  "name": "Suggest a paper",
+  "description": "Suggest an open access modelling case study for the reading list.",
+  "title": "[Paper]: ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Suggest an open access modelling paper for the TIMERA reading collection. A GitHub account is enough; editing access is not needed. Your suggestion will be prepared as a README update for curator review. Please do not upload a PDF."
+      }
+    },
+    {
+      "type": "input",
+      "id": "publication",
+      "attributes": {
+        "label": "Publication link",
+        "description": "DOI link or stable publication page. Use a complete https:// link.",
+        "placeholder": "https://doi.org/10.xxxx/example"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "fulltext",
+      "attributes": {
+        "label": "Open full-text link",
+        "description": "A legal publisher or repository full-text link. Leave blank only if the publication link above opens the full text without payment or institutional sign-in.",
+        "placeholder": "https://pmc.ncbi.nlm.nih.gov/articles/PMC.../"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "category",
+      "attributes": {
+        "label": "Disease category",
+        "options": [
+          "Viral haemorrhagic fevers — Ebola virus disease",
+          "Viral haemorrhagic fevers — Lassa fever",
+          "Viral haemorrhagic fevers — Marburg virus disease",
+          "Viral haemorrhagic fevers — Crimean–Congo haemorrhagic fever",
+          "Viral haemorrhagic fevers — Rift Valley fever",
+          "Vector-borne diseases — Malaria",
+          "Vector-borne diseases — Yellow fever",
+          "Vector-borne diseases — Dengue",
+          "Vector-borne diseases — Chikungunya",
+          "Vector-borne diseases — Zika virus disease",
+          "Vector-borne diseases — West Nile virus disease",
+          "Vector-borne diseases — Japanese encephalitis",
+          "Vector-borne diseases — Leishmaniasis",
+          "Vaccine-preventable bacterial and viral infections — Meningococcal disease",
+          "Vaccine-preventable bacterial and viral infections — Measles",
+          "Vaccine-preventable bacterial and viral infections — Poliomyelitis",
+          "Vaccine-preventable bacterial and viral infections — Rubella",
+          "Vaccine-preventable bacterial and viral infections — Pertussis",
+          "Vaccine-preventable bacterial and viral infections — Diphtheria",
+          "Vaccine-preventable bacterial and viral infections — Pneumococcal disease",
+          "Vaccine-preventable bacterial and viral infections — Rotavirus",
+          "Waterborne and enteric infections — Cholera",
+          "Waterborne and enteric infections — Typhoid and paratyphoid fever",
+          "Waterborne and enteric infections — Shigellosis",
+          "Waterborne and enteric infections — Hepatitis A",
+          "Waterborne and enteric infections — Hepatitis E",
+          "Waterborne and enteric infections — Other diarrhoeal diseases",
+          "Mycobacterial infections — Tuberculosis",
+          "Mycobacterial infections — Leprosy",
+          "HIV and sexually transmitted infections — HIV",
+          "HIV and sexually transmitted infections — Syphilis",
+          "HIV and sexually transmitted infections — Gonorrhoea",
+          "HIV and sexually transmitted infections — Human papillomavirus (HPV)",
+          "HIV and sexually transmitted infections — Hepatitis B",
+          "Neglected tropical diseases — Human African trypanosomiasis (sleeping sickness)",
+          "Neglected tropical diseases — Schistosomiasis",
+          "Neglected tropical diseases — Onchocerciasis",
+          "Neglected tropical diseases — Lymphatic filariasis",
+          "Neglected tropical diseases — Trachoma",
+          "Neglected tropical diseases — Soil-transmitted helminth infections",
+          "Neglected tropical diseases — Rabies",
+          "Respiratory viruses — Respiratory syncytial virus (RSV)",
+          "Respiratory viruses — COVID-19 (SARS-CoV-2)",
+          "Respiratory viruses — Influenza",
+          "Other respiratory infections — Bacterial pneumonia",
+          "Other respiratory infections — MERS coronavirus",
+          "Emerging and zoonotic infections — Mpox",
+          "Emerging and zoonotic infections — Nipah virus disease",
+          "Emerging and zoonotic infections — Avian influenza",
+          "Emerging and zoonotic infections — Plague",
+          "Emerging and zoonotic infections — Anthrax",
+          "Antimicrobial resistance and healthcare-associated infections — Antimicrobial resistance (cross-pathogen)",
+          "Antimicrobial resistance and healthcare-associated infections — Drug-resistant bacterial infections",
+          "Antimicrobial resistance and healthcare-associated infections — Healthcare-associated infections"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "title",
+      "attributes": {
+        "label": "Full paper title",
+        "description": "Copy the complete published title.",
+        "placeholder": "Full paper title"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "authors",
+      "attributes": {
+        "label": "Author citation",
+        "description": "Use the first author and et al.; for one or two authors, use the actual author name(s).",
+        "placeholder": "Hodgson et al."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "year",
+      "attributes": {
+        "label": "Publication year",
+        "description": "Use the year of the journal issue where available.",
+        "placeholder": "2024"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "journal",
+      "attributes": {
+        "label": "Journal",
+        "description": "Use the full journal name.",
+        "placeholder": "BMC Medicine"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "setting",
+      "attributes": {
+        "label": "Setting",
+        "description": "Country or geographic setting modelled, not the authors’ affiliations. For generic simulations, say not country-specific.",
+        "placeholder": "Kenya and South Africa"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "decision",
+      "attributes": {
+        "label": "Public health decision",
+        "description": "Briefly describe the decision this model informs (for curator review only).",
+        "placeholder": "For example, choosing between maternal vaccination and infant monoclonal antibodies."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "checkboxes",
+      "id": "access",
+      "attributes": {
+        "label": "Access confirmation",
+        "options": [
+          {
+            "label": "I checked that the full text is legally available without payment or institutional sign-in.",
+            "required": true
+          }
+        ]
+      }
+    }
+  ]
+}

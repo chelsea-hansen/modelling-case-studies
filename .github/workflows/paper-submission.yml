@@ -1,0 +1,40 @@
+name: Prepare paper submission
+
+on:
+  issues:
+    types: [opened, edited]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: Paper submission issue number to retry
+        required: true
+        type: number
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: paper-submission-${{ github.event.issue.number || inputs.issue_number }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[Paper]:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read submission tools from the default branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Validate and prepare a reviewable README update
+        uses: actions/github-script@v9
+        env:
+          SUBMISSION_ISSUE: ${{ github.event.issue.number || inputs.issue_number }}
+        with:
+          script: |
+            const { run } = require('./scripts/paper-submission.cjs');
+            await run({ github, context, core, issueNumber: Number(process.env.SUBMISSION_ISSUE) });
