@@ -223,7 +223,7 @@ Pitzer et al. (2019). *Science Translational Medicine*.
 Setting: Malawi.
 
 <!-- DOI: 10.1126/sciadv.adn4176 -->
-**[Impact of dosing schedules on performance of rotavirus vaccines in Ghana](https://pmc.ncbi.nlm.nih.gov/articles/PMC11230340/)**  
+**[Impact of dosing schedules on performance of rotavirus vaccines in Ghana](https://pmc.ncbi.nlm.nih.gov/articles/PMC11633732/)**  
 Asare et al. (2024). *Science Advances*.  
 Setting: Ghana.
 
@@ -316,11 +316,6 @@ Setting: Zimbabwe.
 **[Estimating the Impact of Tuberculosis Case Detection in Constrained Health Systems: An Example of Case-Finding in South Africa](https://doi.org/10.1093/aje/kwz038)**  
 Sumner et al. (2019). *American Journal of Epidemiology*.  
 Setting: South Africa.
-
-<!-- DOI: 10.1016/S2214-109X(23)00045-1 -->
-**[The impact of alternative delivery strategies for novel tuberculosis vaccines in low-income and middle-income countries: a modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10030455/)**  
-Clark et al. (2023). *The Lancet Global Health*.  
-Setting: 105 low- and middle-income countries, including countries in sub-Saharan Africa.
 
 **[Modelling the health and economic impacts of M72/AS01E vaccination and BCG-revaccination: Estimates for South Africa](https://doi.org/10.1016/j.vaccine.2024.01.072)**  
 Sumner et al. (2024). *Vaccine*.  
@@ -452,6 +447,10 @@ Setting: Ngorongoro and Serengeti districts, Tanzania.
 <details>
 <summary>Respiratory syncytial virus (RSV)</summary>
 
+**[Modeling the impact of COVID-19 nonpharmaceutical interventions on respiratory syncytial virus transmission in South Africa](https://doi.org/10.1111/irv.13229)**  
+Bents et al. (2023). *Influenza and Other Respiratory Viruses*.  
+Setting: South Africa.
+
 **[Scenario Projections of Respiratory Syncytial Virus Hospitalizations Averted Due to New Immunizations](https://doi.org/10.1001/jamanetworkopen.2025.14622)**  
 Hansen et al. (2025). *JAMA Network Open*.  
 Setting: King County, Washington, United States.
@@ -473,30 +472,34 @@ Setting: England and Wales, United Kingdom.
 <details>
 <summary>COVID-19 (SARS-CoV-2)</summary>
 
-**[Effects of non-pharmaceutical interventions on COVID-19 cases, deaths, and demand for hospital services in the UK: a modelling study](https://doi.org/10.1016/S2468-2667(20)30133-X)**  
-Davies et al. (2020). *The Lancet Public Health*.  
-Setting: United Kingdom.
+**[Using mortuary and burial data to place COVID-19 in Lusaka, Zambia within a global context](https://doi.org/10.1038/s41467-023-39288-6)**  
+Sheppard et al. (2023). *Nature Communications*.  
+Setting: Lusaka, Zambia.
 
-**[The US COVID-19 and Influenza Scenario Modeling Hubs: Delivering long-term projections to guide policy](https://doi.org/10.1016/j.epidem.2023.100738)**  
-Loo et al. (2024). *Epidemics*.  
-Setting: United States.
+**[Epidemiological impact and cost-effectiveness analysis of COVID-19 vaccination in Kenya](https://doi.org/10.1136/bmjgh-2022-009430)**  
+Orangi et al. (2022). *BMJ Global Health*.  
+Setting: Kenya.
 
-**[Evaluation of the US COVID-19 Scenario Modeling Hub for informing pandemic response under uncertainty](https://doi.org/10.1038/s41467-023-42680-x)**  
-Howerton et al. (2023). *Nature Communications*.  
-Setting: United States.
+**[Response strategies for COVID-19 epidemics in African settings: a mathematical modelling study](https://doi.org/10.1186/s12916-020-01789-2)**  
+van Zandvoort et al. (2020). *BMC Medicine*.  
+Setting: Mauritius, Nigeria and Niger.
 
 </details>
 
 <details>
 <summary>Influenza</summary>
 
+**[The roles of pre-season immunity, age, viral shedding, and community exposures in shaping influenza household transmission dynamics](https://doi.org/10.1038/s41467-026-76037-x)**  
+Sauter et al. (2026). *Nature Communications*.  
+Setting: Rural and urban communities, South Africa.
+
 **[Seasonal influenza vaccination in Kenya: an economic evaluation using dynamic transmission modelling](https://doi.org/10.1186/s12916-020-01687-7)**  
 Dawa et al. (2020). *BMC Medicine*.  
 Setting: Kenya.
 
-**[Impact of increased influenza vaccination in 2–3-year-old children on disease burden within the general population: A Bayesian model-based approach](https://doi.org/10.1371/journal.pone.0186739)**  
-Rajaram et al. (2017). *PLOS ONE*.  
-Setting: England, United Kingdom.
+**[Projections of the impact of transmission-reducing pediatric influenza vaccine in South Africa using high resolution immunologic and infection data](https://www.medrxiv.org/content/10.1101/2025.04.04.25325228v1)**  
+Kleynhans et al. (2025). *medRxiv* (preprint; not peer reviewed).  
+Setting: South Africa.
 
 </details>
 
@@ -569,7 +572,7 @@ Setting: England, United Kingdom.
 
 [Use the submission form](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) to paste a publication link, select a disease category, and enter the title, authors, year, journal and setting. Include a freely accessible full-text link if the publication link is paywalled. A proposed README addition is prepared automatically for curator review; the public list changes only when the curator accepts it. A GitHub account is required, but repository editing access is not.
 
-Only suggest published journal articles with a legally available full text that readers can access without payment or institutional sign-in. Preprints are not included. Select transmission modelling studies addressing a concrete public health decision; economic evaluations without a transmission model are outside the scope of the case-study collection. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
+Only suggest published journal articles with a legally available full text that readers can access without payment or institutional sign-in. Preprints are generally excluded; the Kleynhans influenza study is included as an explicitly labelled curator-selected exception. Select transmission modelling studies addressing a concrete public health decision; economic evaluations without a transmission model are outside the scope of the case-study collection. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
 
 To add a paper manually:
 

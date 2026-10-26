@@ -28,7 +28,6 @@ Publisher records, PubMed and publisher/repository full texts were used to check
 | Hodgson et al. (2024) | 10.1016/j.lanepe.2023.100829 | [Open access full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10928299/) |
 | Hodgson et al. (2020) | 10.1186/s12916-020-01802-8 | [Publisher open access](https://link.springer.com/article/10.1186/s12916-020-01802-8) |
 | Hodgson et al. (2022) | 10.1016/j.vaccine.2022.10.041 | [Publisher open access](https://www.sciencedirect.com/science/article/pii/S0264410X22013007) |
-| Davies et al. (2020) | 10.1016/S2468-2667(20)30133-X | [Full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7266572/) |
 | Runge et al. (2022) | 10.1186/s12936-022-04099-5 | [Publisher open access](https://link.springer.com/article/10.1186/s12936-022-04099-5) |
 | Ozodiegwu et al. (2023) | 10.1186/s12936-023-04563-w | [Publisher open access](https://link.springer.com/article/10.1186/s12936-023-04563-w) |
 | Schmit et al. (2024) | 10.1016/S1473-3099(23)00816-2 | [Publisher open access](https://www.sciencedirect.com/science/article/pii/S1473309923008162); [Oxford repository record and rights statement](https://ora.ox.ac.uk/objects/uuid%3A67c659ad-5e7a-460e-baa9-3917b2ac1f58) |
@@ -37,15 +36,24 @@ Publisher records, PubMed and publisher/repository full texts were used to check
 | Thakkar et al. (2024) | 10.3390/vaccines12030314 | [Publisher open access](https://www.mdpi.com/2076-393X/12/3/314) |
 | Thakkar et al. (2026) | 10.1371/journal.pone.0341016 | [Publisher open access; final journal version](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0341016) |
 | Verguet et al. (2015) | 10.1016/j.vaccine.2014.11.050 | [Open full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336184/) |
-| Clark et al. (2023) | 10.1016/S2214-109X(23)00045-1 | [Open full text in PMC; final journal version](https://pmc.ncbi.nlm.nih.gov/articles/PMC10030455/) |
 | Sumner et al. (2024) | 10.1016/j.vaccine.2024.01.072 | [Published CC BY full text in LSHTM's repository](https://researchonline.lshtm.ac.uk/id/eprint/4672757/1/Sumner-etal-2024-Modelling-the-health-and-economic-impacts-of-M72-AS01E-vaccination-and-BCG-revaccination.pdf) |
 | Tanvir et al. (2026) | 10.1371/journal.pmed.1004595 | [Publisher open access](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004595) |
 | Johnson et al. (2026) | 10.1080/16549716.2026.2710936 | [Open full text in PMC; final journal version](https://pmc.ncbi.nlm.nih.gov/articles/PMC13487854/) |
 | Dawa et al. (2020) | 10.1186/s12916-020-01687-7 | [Publisher open access](https://link.springer.com/article/10.1186/s12916-020-01687-7) |
-| Rajaram et al. (2017) | 10.1371/journal.pone.0186739 | [Publisher open access](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186739) |
 | Seaman et al. (2026) | 10.1016/j.langlo.2026.103975 | [Publisher record](https://www.sciencedirect.com/science/article/pii/S2214109X26001373?dgcid=rss_sd_all); [author-institution open-access listing](https://www.burnet.edu.au/about-us/our-people-and-structure/our-people/chris-seaman/) |
 
 ## Editorial changes
+
+- Added Sheppard et al. (2023), [Using mortuary and burial data to place COVID-19 in Lusaka, Zambia within a global context](https://www.nature.com/articles/s41467-023-39288-6), DOI 10.1038/s41467-023-39288-6, Nature Communications 14:3840, published 29 June 2023. Publisher open access. At the curator's explicit request, included as an inference and burden-estimation example rather than a direct intervention comparison. The study fits an age-structured SARS-CoV-2 transmission model to mortuary, burial and prevalence data. The publisher flags an author correction dated 12 March 2024; the README links to the maintained journal article.
+
+- Added Sauter et al. (2026), DOI 10.1038/s41467-026-76037-x, under influenza following curator approval. [Published Nature Communications open-access full text](https://www.nature.com/articles/s41467-026-76037-x); South African household transmission model, with Kaiyuan Sun as co-senior author. Removed the US/UK COVID-19 entries by Davies, Loo and Howerton at the curator's request; Orangi and van Zandvoort remain. Earlier addition notes below are editorial history.
+
+- Added Kleynhans et al. (2025), DOI 10.1101/2025.04.04.25325228, under influenza at the curator's explicit request despite its preprint status. The [freely available medRxiv version 1](https://www.medrxiv.org/content/10.1101/2025.04.04.25325228v1) is labelled as a preprint, not peer reviewed. This is a specific exception, not a general change to submission eligibility.
+
+- Added Orangi et al. (2022), DOI 10.1136/bmjgh-2022-009430, and van Zandvoort et al. (2020), DOI 10.1186/s12916-020-01789-2, following curator approval of the African COVID-19 shortlist. Both are published open-access transmission-modelling studies; publisher full texts are linked through their DOIs.
+- Added Bents et al. (2023), DOI 10.1111/irv.13229, under RSV. The [published Wiley full text](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/irv.13229) is CC BY and describes an age-structured SEIRS model calibrated to South African surveillance hospitalisations. Its 2022 projections informed government hospital-preparedness alerts. Used the 2023 journal version rather than the earlier preprint.
+
+- Removed Clark's 2023 TB vaccine paper and Rajaram's 2017 influenza paper at the curator's request. Corrected Asare (2024) to the published Science Advances article, PMC11633732; the previous link, PMC11230340, was its medRxiv preprint. The earlier claim that all four rotavirus links were journal versions was incorrect.
 
 - Added Howerton et al. (2023), [Evaluation of the US COVID-19 Scenario Modeling Hub for informing pandemic response under uncertainty](https://www.nature.com/articles/s41467-023-42680-x), DOI 10.1038/s41467-023-42680-x. Published 20 November 2023, Nature Communications 14:7260; publisher open access. This primary evaluation of multi-model transmission scenario projections and ensemble performance supporting US pandemic response complements Loo's operational account. Used the final journal article, not the earlier preprint with a different title.
 
@@ -56,7 +64,7 @@ Publisher records, PubMed and publisher/repository full texts were used to check
 | Rotavirus entry | DOI | Full-text evidence / route |
 | --- | --- | --- |
 | Pitzer et al. (2019) | 10.1126/scitranslmed.aav6419 | [Accepted manuscript of the published journal article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7083214/) |
-| Asare et al. (2024) | 10.1126/sciadv.adn4176 | [Open full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11230340/) |
+| Asare et al. (2024) | 10.1126/sciadv.adn4176 | [Published Science Advances full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11633732/) |
 | Asare et al. (2026) | 10.1093/infdis/jiag003 | [Open full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13175613/) |
 | Park et al. (2017) | 10.1016/j.vaccine.2017.09.020 | [Open full text of the published Vaccine article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185385/) |
 
