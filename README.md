@@ -67,6 +67,27 @@ Setting: Sierra Leone.
 Griffin et al. (2010). *PLOS Medicine*.  
 Setting: Cameroon, Democratic Republic of the Congo, Ghana, Mozambique, Tanzania and Uganda.
 
+**[Sub-national tailoring of malaria interventions in Mainland Tanzania: simulation of the impact of strata-specific intervention combinations using modelling](https://doi.org/10.1186/s12936-022-04099-5)**  
+Runge et al. (2022). *Malaria Journal*.  
+Setting: Mainland Tanzania.
+
+**[Application of mathematical modelling to inform national malaria intervention planning in Nigeria](https://doi.org/10.1186/s12936-023-04563-w)**  
+Ozodiegwu et al. (2023). *Malaria Journal*.  
+Setting: Nigeria.
+
+**[The public health impact and cost-effectiveness of the R21/Matrix-M malaria vaccine: a mathematical modelling study](https://doi.org/10.1016/S1473-3099(23)00816-2)**  
+Schmit et al. (2024). *The Lancet Infectious Diseases*.  
+Setting: Sub-Saharan African transmission settings, using trial data from Burkina Faso.
+
+<!-- DOI: 10.1016/S0140-6736(15)00725-4 -->
+**[Public health impact and cost-effectiveness of the RTS,S/AS01 malaria vaccine: a systematic comparison of predictions from four mathematical models](https://pmc.ncbi.nlm.nih.gov/articles/PMC4723722/)**  
+Penny et al. (2016). *The Lancet*.  
+Setting: Malaria-endemic African settings.
+
+**[Modelling the cost-effectiveness of introducing the RTS,S malaria vaccine relative to scaling up other malaria interventions in sub-Saharan Africa](https://doi.org/10.1136/bmjgh-2016-000090)**  
+Winskill et al. (2017). *BMJ Global Health*.  
+Setting: Sub-Saharan Africa.
+
 </details>
 
 <details>
@@ -143,6 +164,19 @@ Setting: African meningitis belt.
 Grais et al. (2008). *Journal of the Royal Society Interface*.  
 Setting: Niamey, Niger.
 
+**[Estimating the Impact of Vaccination Campaigns on Measles Transmission in Somalia](https://doi.org/10.3390/vaccines12030314)**  
+Thakkar et al. (2024). *Vaccines*.  
+Setting: Somalia.
+
+**[Routine immunization intensification, vaccination campaigns, and measles transmission in Southern Nigeria](https://doi.org/10.1371/journal.pone.0341016)**  
+Thakkar et al. (2026). *PLOS ONE*.  
+Setting: Southern Nigeria.
+
+<!-- DOI: 10.1016/j.vaccine.2014.11.050 -->
+**[Controlling measles using supplemental immunization activities: a mathematical model to inform optimal policy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336184/)**  
+Verguet et al. (2015). *Vaccine*.  
+Setting: Afghanistan, Burkina Faso, Ethiopia, India (including Bihar and Uttar Pradesh), Indonesia, Madagascar, Mali, Niger and Nigeria.
+
 </details>
 
 <details>
@@ -183,7 +217,34 @@ Setting: Niamey, Niger.
 <details>
 <summary>Rotavirus</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
+<!-- DOI: 10.1126/scitranslmed.aav6419 -->
+**[Evaluating strategies to improve rotavirus vaccine impact during the second year of life in Malawi](https://pmc.ncbi.nlm.nih.gov/articles/PMC7083214/)**  
+Pitzer et al. (2019). *Science Translational Medicine*.  
+Setting: Malawi.
+
+<!-- DOI: 10.1126/sciadv.adn4176 -->
+**[Impact of dosing schedules on performance of rotavirus vaccines in Ghana](https://pmc.ncbi.nlm.nih.gov/articles/PMC11230340/)**  
+Asare et al. (2024). *Science Advances*.  
+Setting: Ghana.
+
+<!-- DOI: 10.1093/infdis/jiag003 -->
+**[Quantifying the Impact of Switching From Rotarix to Rotavac Rotavirus Vaccine in Ghana](https://pmc.ncbi.nlm.nih.gov/articles/PMC13175613/)**  
+Asare et al. (2026). *The Journal of Infectious Diseases*.  
+Setting: Navrongo, Ghana.
+
+<!-- DOI: 10.1016/j.vaccine.2017.09.020 -->
+**[An ensemble approach to predicting the impact of vaccination on rotavirus disease in Niger](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185385/)**  
+Park et al. (2017). *Vaccine*.  
+Setting: Maradi region, Niger.
+
+</details>
+
+<details>
+<summary>Hepatitis B</summary>
+
+**[Cost-effectiveness of the hepatitis B birth-dose vaccine in South Africa: a mathematical modelling analysis](https://doi.org/10.1016/j.langlo.2026.103975)**  
+Seaman et al. (2026). *The Lancet Global Health*.  
+Setting: South Africa.
 
 </details>
 
@@ -256,6 +317,24 @@ Setting: Zimbabwe.
 Sumner et al. (2019). *American Journal of Epidemiology*.  
 Setting: South Africa.
 
+<!-- DOI: 10.1016/S2214-109X(23)00045-1 -->
+**[The impact of alternative delivery strategies for novel tuberculosis vaccines in low-income and middle-income countries: a modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10030455/)**  
+Clark et al. (2023). *The Lancet Global Health*.  
+Setting: 105 low- and middle-income countries, including countries in sub-Saharan Africa.
+
+**[Modelling the health and economic impacts of M72/AS01E vaccination and BCG-revaccination: Estimates for South Africa](https://doi.org/10.1016/j.vaccine.2024.01.072)**  
+Sumner et al. (2024). *Vaccine*.  
+Setting: South Africa.
+
+**[Estimating the population impact of new tuberculosis vaccines depending on efficacy against infectious asymptomatic tuberculosis: A modelling study](https://doi.org/10.1371/journal.pmed.1004595)**  
+Tanvir et al. (2026). *PLOS Medicine*.  
+Setting: India.
+
+<!-- DOI: 10.1080/16549716.2026.2710936 -->
+**[Towards ending tuberculosis in South Africa: an uncertainty analysis of the programmes and factors most critical to future declines](https://pmc.ncbi.nlm.nih.gov/articles/PMC13487854/)**  
+Johnson et al. (2026). *Global Health Action*.  
+Setting: South Africa.
+
 </details>
 
 <details>
@@ -295,13 +374,6 @@ Setting: Zambia and South Africa.
 
 <details>
 <summary>Human papillomavirus (HPV)</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Hepatitis B</summary>
 
 <!-- Add papers here using the template at the bottom of this file. -->
 
@@ -410,7 +482,13 @@ Setting: United Kingdom.
 <details>
 <summary>Influenza</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
+**[Seasonal influenza vaccination in Kenya: an economic evaluation using dynamic transmission modelling](https://doi.org/10.1186/s12916-020-01687-7)**  
+Dawa et al. (2020). *BMC Medicine*.  
+Setting: Kenya.
+
+**[Impact of increased influenza vaccination in 2–3-year-old children on disease burden within the general population: A Bayesian model-based approach](https://doi.org/10.1371/journal.pone.0186739)**  
+Rajaram et al. (2017). *PLOS ONE*.  
+Setting: England, United Kingdom.
 
 </details>
 
@@ -483,7 +561,7 @@ Setting: United Kingdom.
 
 [Use the submission form](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) to paste a publication link, select a disease category, and enter the title, authors, year, journal and setting. Include a freely accessible full-text link if the publication link is paywalled. A proposed README addition is prepared automatically for curator review; the public list changes only when the curator accepts it. A GitHub account is required, but repository editing access is not.
 
-Only suggest papers with a legally available full text that readers can access without payment or institutional sign-in. Select transmission modelling studies addressing a concrete public health decision; economic evaluations without a transmission model are outside the scope of the case-study collection. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
+Only suggest published journal articles with a legally available full text that readers can access without payment or institutional sign-in. Preprints are not included. Select transmission modelling studies addressing a concrete public health decision; economic evaluations without a transmission model are outside the scope of the case-study collection. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
 
 To add a paper manually:
 

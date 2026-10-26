@@ -6,7 +6,7 @@
     {
       "type": "markdown",
       "attributes": {
-        "value": "Suggest an open access transmission modelling paper for the reading collection. Economic evaluations without a transmission model are outside scope. A GitHub account is enough; editing access is not needed. Your suggestion will be prepared as a README update for curator review. Please do not upload a PDF."
+        "value": "Suggest a published, open access transmission modelling paper for the reading collection. Preprints and economic evaluations without a transmission model are outside scope. A GitHub account is enough; editing access is not needed. Your suggestion will be prepared as a README update for curator review. Please do not upload a PDF."
       }
     },
     {
@@ -60,6 +60,7 @@
           "Vaccine-preventable bacterial and viral infections — Diphtheria",
           "Vaccine-preventable bacterial and viral infections — Pneumococcal disease",
           "Vaccine-preventable bacterial and viral infections — Rotavirus",
+          "Vaccine-preventable bacterial and viral infections — Hepatitis B",
           "Waterborne and enteric infections — Cholera",
           "Waterborne and enteric infections — Typhoid and paratyphoid fever",
           "Waterborne and enteric infections — Shigellosis",
@@ -72,7 +73,6 @@
           "HIV and sexually transmitted infections — Syphilis",
           "HIV and sexually transmitted infections — Gonorrhoea",
           "HIV and sexually transmitted infections — Human papillomavirus (HPV)",
-          "HIV and sexually transmitted infections — Hepatitis B",
           "Neglected tropical diseases — Human African trypanosomiasis (sleeping sickness)",
           "Neglected tropical diseases — Schistosomiasis",
           "Neglected tropical diseases — Onchocerciasis",
