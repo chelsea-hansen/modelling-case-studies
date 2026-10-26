@@ -23,6 +23,7 @@ function categories(readme) {
   const result = [];
   for (const match of body.matchAll(/<details>|<summary>(.*?)<\/summary>|<\/details>/g)) {
     if (match[0] === '<details>') {
+      if (stack.length) stack.at(-1).hasChildren = true;
       stack.push({});
     } else if (match[0] === '</details>') {
       const section = stack.pop();
@@ -33,6 +34,9 @@ function categories(readme) {
           category: `${stack[0].title} — ${section.title}`,
           close: match.index,
         });
+      } else if (stack.length === 0 && !section.hasChildren) {
+        if (!section.title) throw new Error('A README section has no title.');
+        result.push({ category: section.title, close: match.index });
       }
     } else {
       if (!stack.length) throw new Error('The README has a summary outside a section.');

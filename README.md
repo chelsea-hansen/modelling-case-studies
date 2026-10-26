@@ -1,10 +1,8 @@
 # Modelling for Public Health Decision-Making
 
-A growing collection of open access papers showing how infectious disease modelling can inform public health decisions, organised by disease family and pathogen. Click a disease family, then a pathogen, to view its papers.
+A growing collection of open access papers showing how infectious disease transmission modelling can inform public health decisions, organised by disease family and pathogen. The collection prioritises studies from sub-Saharan Africa. For respiratory viruses, we also include examples from North America and Europe.
 
-The collection supports the TIMERA infectious disease modelling course and prioritises studies from sub-Saharan Africa and other low- and middle-income countries. For respiratory viruses, we also include strong examples from North America and Europe, alongside African studies.
-
-Paper titles link to full texts that can be read without payment or institutional access, including legally available repository manuscripts. Reuse rights vary by paper. Empty pathogen sections are included for future additions.
+Paper titles link to full texts that can be read without payment or institutional access. Reuse rights vary by paper. Empty pathogen sections are included for future additions.
 
 [Suggest a paper](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) using the submission form (GitHub sign-in required). Submissions are reviewed before appearing in the collection.
 
@@ -362,10 +360,6 @@ Setting: Simulated endemic districts; not country-specific.
 Malizia et al. (2021). *Transactions of the Royal Society of Tropical Medicine and Hygiene*.  
 Setting: Simulated moderate- and high-endemicity settings; not country-specific.
 
-**[Deworming women of reproductive age during adolescence and pregnancy: what is the impact on morbidity from soil-transmitted helminths infection?](https://doi.org/10.1186/s13071-021-04620-w)**  
-Vegvari et al. (2021). *Parasites & Vectors*.  
-Setting: Simulated endemic settings using Kenyan demographic data.
-
 </details>
 
 <details>
@@ -402,10 +396,6 @@ Setting: England, United Kingdom.
 Hodgson et al. (2022). *Vaccine*.  
 Setting: England and Wales, United Kingdom.
 
-**[Estimating the cost-effectiveness of maternal vaccination and monoclonal antibodies for respiratory syncytial virus in Kenya and South Africa](https://doi.org/10.1186/s12916-023-02806-w)**  
-Koltai et al. (2023). *BMC Medicine*.  
-Setting: Kenya and South Africa.
-
 </details>
 
 <details>
@@ -420,36 +410,6 @@ Setting: United Kingdom.
 <details>
 <summary>Influenza</summary>
 
-**[Assessing Optimal Target Populations for Influenza Vaccination Programmes: An Evidence Synthesis and Modelling Study](https://doi.org/10.1371/journal.pmed.1001527)**  
-Baguelin et al. (2013). *PLOS Medicine*.  
-Setting: England and Wales, United Kingdom.
-
-<!-- DOI: 10.1371/currents.RRN1134 -->
-**[Optimizing allocation for a delayed influenza vaccination campaign](https://pmc.ncbi.nlm.nih.gov/articles/PMC2791891/)**  
-Medlock et al. (2009). *PLOS Currents*.  
-Setting: United States.
-
-**[A cost-effectiveness analysis of South Africa’s seasonal influenza vaccination programme](https://doi.org/10.1016/j.vaccine.2020.11.028)**  
-Edoka et al. (2021). *Vaccine*.  
-Setting: South Africa.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Other respiratory infections</strong></summary>
-
-<details>
-<summary>Bacterial pneumonia</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>MERS coronavirus</summary>
-
 <!-- Add papers here using the template at the bottom of this file. -->
 
 </details>
@@ -458,6 +418,20 @@ Setting: South Africa.
 
 <details>
 <summary><strong>Emerging and zoonotic infections</strong></summary>
+
+<details>
+<summary>MERS coronavirus</summary>
+
+<!-- Add papers here using the template at the bottom of this file. -->
+
+</details>
+
+<details>
+<summary>SARS-CoV-1</summary>
+
+<!-- Add papers here using the template at the bottom of this file. -->
+
+</details>
 
 <details>
 <summary>Mpox</summary>
@@ -497,28 +471,9 @@ Setting: South Africa.
 </details>
 
 <details>
-<summary><strong>Antimicrobial resistance and healthcare-associated infections</strong></summary>
-
-<details>
-<summary>Antimicrobial resistance (cross-pathogen)</summary>
+<summary><strong>Other</strong></summary>
 
 <!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Drug-resistant bacterial infections</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Healthcare-associated infections</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
 
 </details>
 
@@ -528,7 +483,7 @@ Setting: South Africa.
 
 [Use the submission form](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) to paste a publication link, select a disease category, and enter the title, authors, year, journal and setting. Include a freely accessible full-text link if the publication link is paywalled. A proposed README addition is prepared automatically for curator review; the public list changes only when the curator accepts it. A GitHub account is required, but repository editing access is not.
 
-Only suggest papers with a legally available full text that readers can access without payment or institutional sign-in. Prefer modelling studies addressing a concrete public health decision. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
+Only suggest papers with a legally available full text that readers can access without payment or institutional sign-in. Select transmission modelling studies addressing a concrete public health decision; economic evaluations without a transmission model are outside the scope of the case-study collection. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
 
 To add a paper manually:
 

@@ -23,23 +23,20 @@ Publisher records, PubMed and publisher/repository full texts were used to check
 | Rock et al. (2017) | 10.1371/journal.pntd.0005162 | [Publisher open access](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0005162) |
 | Giardina et al. (2019) | 10.1371/journal.pntd.0007514 | [Publisher open access](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0007514) |
 | Malizia et al. (2021) | 10.1093/trstmh/traa156 | [Full text at the publisher](https://academic.oup.com/trstmh/article/115/3/253/6033510) and [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7798673/) |
-| Vegvari et al. (2021) | 10.1186/s13071-021-04620-w | [Publisher open access](https://link.springer.com/article/10.1186/s13071-021-04620-w) |
 | Fitzpatrick et al. (2014) | 10.7326/M13-0542 | [Author manuscript in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4084874/); README links directly here |
 | Hansen et al. (2025) | 10.1001/jamanetworkopen.2025.14622 | [Publisher open access](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2835178) |
 | Hodgson et al. (2024) | 10.1016/j.lanepe.2023.100829 | [Open access full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10928299/) |
 | Hodgson et al. (2020) | 10.1186/s12916-020-01802-8 | [Publisher open access](https://link.springer.com/article/10.1186/s12916-020-01802-8) |
 | Hodgson et al. (2022) | 10.1016/j.vaccine.2022.10.041 | [Publisher open access](https://www.sciencedirect.com/science/article/pii/S0264410X22013007) |
-| Koltai et al. (2023) | 10.1186/s12916-023-02806-w | [Publisher open access](https://link.springer.com/article/10.1186/s12916-023-02806-w) |
 | Davies et al. (2020) | 10.1016/S2468-2667(20)30133-X | [Full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7266572/) |
-| Baguelin et al. (2013) | 10.1371/journal.pmed.1001527 | [Publisher open access](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001527) |
-| Medlock et al. (2009), delayed vaccination campaign | 10.1371/currents.RRN1134 | [Open access full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2791891/) |
-| Edoka et al. (2021) | 10.1016/j.vaccine.2020.11.028 | [Publisher open access](https://www.sciencedirect.com/science/article/pii/S0264410X20314687) |
 
 ## Editorial changes
 
-- Replaced Medlock and Galvani's *Science* paper, **Optimizing influenza vaccine distribution** (10.1126/science.1175570), because a suitable open full text was not established. Its replacement is a different, related US influenza vaccine-allocation study by Medlock and colleagues; it is not an alternative link to the same paper.
+- Removed all influenza entries (Baguelin, Medlock and Edoka) at the curator's request, pending a separate literature search. The empty influenza section is retained.
 - Used repository links for the WHO Ebola, yellow-fever fractional-dose, measles response and Tanzanian rabies papers to avoid relying on publisher access. Their DOI identifiers remain in hidden README comments.
-- Added two further Hodgson first-author RSV studies (2020 and 2022), an RSV cost-effectiveness study in Kenya and South Africa, and an influenza vaccination cost-effectiveness study in South Africa. The 2020 Hodgson model uses English surveillance data and is labelled England.
-- Giardina is first author on the 2019 sampling paper and a co-author on the Malizia and Vegvari papers. The former two use generic simulated endemic settings, rather than country-specific intervention evaluations. The Vegvari model uses Kenyan demographic inputs. These settings are distinguished explicitly in the README.
-- Used journal-issue years where online and issue publication differ: Malizia (2021; first online December 2020) and Edoka (2021; first online December 2020).
+- Retained two further Hodgson first-author RSV studies (2020 and 2022). The 2020 Hodgson model uses English surveillance data and is labelled England.
+- Removed the Koltai RSV and Vegvari soil-transmitted helminth papers at the curator's request to focus the case-study collection on transmission models. Economic evaluations without a transmission model are outside scope; the original methodological background readings remain identified separately.
+- Giardina is first author on the 2019 sampling paper and a co-author on the Malizia paper. Both use generic simulated endemic settings, rather than country-specific intervention evaluations, as indicated in the README.
+- Used the journal-issue year for Malizia (2021; first online December 2020).
+- Removed the separate other-respiratory-infections family. MERS and a new SARS-CoV-1 placeholder are under emerging and zoonotic infections. The AMR/healthcare-associated family is replaced by Other, with no subheadings for now.
 - Avoided asserting that most respiratory-virus modelling literature comes from North America and Europe: establishing that would require a separate review. The introduction instead states the collection's broader geographic selection policy.

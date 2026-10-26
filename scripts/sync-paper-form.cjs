@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, '..');
 const readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
 const body = [{
   type: 'markdown',
-  attributes: { value: 'Suggest an open access modelling paper for the TIMERA reading collection. A GitHub account is enough; editing access is not needed. Your suggestion will be prepared as a README update for curator review. Please do not upload a PDF.' },
+  attributes: { value: 'Suggest an open access transmission modelling paper for the reading collection. Economic evaluations without a transmission model are outside scope. A GitHub account is enough; editing access is not needed. Your suggestion will be prepared as a README update for curator review. Please do not upload a PDF.' },
 }];
 function input(id, description, placeholder, required = true) {
   body.push({ type: 'input', id, attributes: { label: FIELDS[id], description, placeholder }, validations: { required } });

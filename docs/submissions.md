@@ -2,7 +2,7 @@
 
 Participants use the **Suggest a paper** link in the README. They need a GitHub account and must be signed in, but do not need repository editing access. The repository must be public and have Issues enabled.
 
-The form collects the publication link, optional separate open full-text link, disease category, full title, author citation, year, journal and setting. Participants also explain the public health decision and confirm that they opened a legally available full text without payment or institutional sign-in. The decision explanation stays in the submission; it is not added to the README.
+The form collects the publication link, optional separate open full-text link, disease category, full title, author citation, year, journal and setting. Participants also explain the public health decision and confirm that they opened a legally available full text without payment or institutional sign-in. Submissions should use a transmission model; economic evaluations without a transmission model are outside scope. The decision explanation stays in the submission; it is not added to the README.
 
 On submission, GitHub Actions validates the fields, checks for an existing DOI, title or link, and prepares a pull request containing a README addition in the selected section. A pull request is a proposed change for the curator to review. Nothing is automatically merged into the public list.
 
