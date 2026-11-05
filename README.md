@@ -12,23 +12,23 @@ Paper titles link to full texts that can be read without payment or institutiona
 <details>
 <summary>Ebola virus disease</summary>
 
-<!-- DOI: 10.1016/j.jtbi.2017.05.034 -->
-**[Modeling spatial invasion of Ebola in West Africa](https://pmc.ncbi.nlm.nih.gov/articles/PMC5576591/)**  
-D’Silva and Eisenberg (2017). *Journal of Theoretical Biology*.  
+<!-- DOI: 10.1056/NEJMoa1411100 -->
+**[Ebola Virus Disease in West Africa—The First 9 Months of the Epidemic and Forward Projections](https://pmc.ncbi.nlm.nih.gov/articles/PMC4235004/)**  
+WHO Ebola Response Team (2014). *New England Journal of Medicine*.  
 Setting: Guinea, Liberia and Sierra Leone.
 
 **[Measuring the impact of Ebola control measures in Sierra Leone](https://doi.org/10.1073/pnas.1508814112)**  
 Kucharski et al. (2015). *Proceedings of the National Academy of Sciences*.  
 Setting: Sierra Leone.
 
-<!-- DOI: 10.1056/NEJMoa1411100 -->
-**[Ebola Virus Disease in West Africa—The First 9 Months of the Epidemic and Forward Projections](https://pmc.ncbi.nlm.nih.gov/articles/PMC4235004/)**  
-WHO Ebola Response Team (2014). *New England Journal of Medicine*.  
-Setting: Guinea, Liberia and Sierra Leone.
-
 **[Evaluation of the Benefits and Risks of Introducing Ebola Community Care Centers, Sierra Leone](https://doi.org/10.3201/eid2103.141892)**  
 Kucharski et al. (2015). *Emerging Infectious Diseases*.  
 Setting: Sierra Leone.
+
+<!-- DOI: 10.1016/j.jtbi.2017.05.034 -->
+**[Modeling spatial invasion of Ebola in West Africa](https://pmc.ncbi.nlm.nih.gov/articles/PMC5576591/)**  
+D’Silva and Eisenberg (2017). *Journal of Theoretical Biology*.  
+Setting: Guinea, Liberia and Sierra Leone.
 
 </details>
 
@@ -58,6 +58,15 @@ Setting: Simulated malaria-endemic settings; not country-specific.
 Griffin et al. (2010). *PLOS Medicine*.  
 Setting: Cameroon, Democratic Republic of the Congo, Ghana, Mozambique, Tanzania and Uganda.
 
+<!-- DOI: 10.1016/S0140-6736(15)00725-4 -->
+**[Public health impact and cost-effectiveness of the RTS,S/AS01 malaria vaccine: a systematic comparison of predictions from four mathematical models](https://pmc.ncbi.nlm.nih.gov/articles/PMC4723722/)**  
+Penny et al. (2016). *The Lancet*.  
+Setting: Malaria-endemic African settings.
+
+**[Modelling the cost-effectiveness of introducing the RTS,S malaria vaccine relative to scaling up other malaria interventions in sub-Saharan Africa](https://doi.org/10.1136/bmjgh-2016-000090)**  
+Winskill et al. (2017). *BMJ Global Health*.  
+Setting: Sub-Saharan Africa.
+
 **[Sub-national tailoring of malaria interventions in Mainland Tanzania: simulation of the impact of strata-specific intervention combinations using modelling](https://doi.org/10.1186/s12936-022-04099-5)**  
 Runge et al. (2022). *Malaria Journal*.  
 Setting: Mainland Tanzania.
@@ -69,15 +78,6 @@ Setting: Nigeria.
 **[The public health impact and cost-effectiveness of the R21/Matrix-M malaria vaccine: a mathematical modelling study](https://doi.org/10.1016/S1473-3099(23)00816-2)**  
 Schmit et al. (2024). *The Lancet Infectious Diseases*.  
 Setting: Sub-Saharan African transmission settings, using trial data from Burkina Faso.
-
-<!-- DOI: 10.1016/S0140-6736(15)00725-4 -->
-**[Public health impact and cost-effectiveness of the RTS,S/AS01 malaria vaccine: a systematic comparison of predictions from four mathematical models](https://pmc.ncbi.nlm.nih.gov/articles/PMC4723722/)**  
-Penny et al. (2016). *The Lancet*.  
-Setting: Malaria-endemic African settings.
-
-**[Modelling the cost-effectiveness of introducing the RTS,S malaria vaccine relative to scaling up other malaria interventions in sub-Saharan Africa](https://doi.org/10.1136/bmjgh-2016-000090)**  
-Winskill et al. (2017). *BMJ Global Health*.  
-Setting: Sub-Saharan Africa.
 
 </details>
 
@@ -122,6 +122,11 @@ Setting: African meningitis belt.
 Grais et al. (2008). *Journal of the Royal Society Interface*.  
 Setting: Niamey, Niger.
 
+<!-- DOI: 10.1016/j.vaccine.2014.11.050 -->
+**[Controlling measles using supplemental immunization activities: a mathematical model to inform optimal policy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336184/)**  
+Verguet et al. (2015). *Vaccine*.  
+Setting: Afghanistan, Burkina Faso, Ethiopia, India (including Bihar and Uttar Pradesh), Indonesia, Madagascar, Mali, Niger and Nigeria.
+
 **[Estimating the Impact of Vaccination Campaigns on Measles Transmission in Somalia](https://doi.org/10.3390/vaccines12030314)**  
 Thakkar et al. (2024). *Vaccines*.  
 Setting: Somalia.
@@ -130,15 +135,15 @@ Setting: Somalia.
 Thakkar et al. (2026). *PLOS ONE*.  
 Setting: Southern Nigeria.
 
-<!-- DOI: 10.1016/j.vaccine.2014.11.050 -->
-**[Controlling measles using supplemental immunization activities: a mathematical model to inform optimal policy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336184/)**  
-Verguet et al. (2015). *Vaccine*.  
-Setting: Afghanistan, Burkina Faso, Ethiopia, India (including Bihar and Uttar Pradesh), Indonesia, Madagascar, Mali, Niger and Nigeria.
-
 </details>
 
 <details>
 <summary>Rotavirus</summary>
+
+<!-- DOI: 10.1016/j.vaccine.2017.09.020 -->
+**[An ensemble approach to predicting the impact of vaccination on rotavirus disease in Niger](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185385/)**  
+Park et al. (2017). *Vaccine*.  
+Setting: Maradi region, Niger.
 
 <!-- DOI: 10.1126/scitranslmed.aav6419 -->
 **[Evaluating strategies to improve rotavirus vaccine impact during the second year of life in Malawi](https://pmc.ncbi.nlm.nih.gov/articles/PMC7083214/)**  
@@ -154,11 +159,6 @@ Setting: Ghana.
 **[Quantifying the Impact of Switching From Rotarix to Rotavac Rotavirus Vaccine in Ghana](https://pmc.ncbi.nlm.nih.gov/articles/PMC13175613/)**  
 Asare et al. (2026). *The Journal of Infectious Diseases*.  
 Setting: Navrongo, Ghana.
-
-<!-- DOI: 10.1016/j.vaccine.2017.09.020 -->
-**[An ensemble approach to predicting the impact of vaccination on rotavirus disease in Niger](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185385/)**  
-Park et al. (2017). *Vaccine*.  
-Setting: Maradi region, Niger.
 
 </details>
 
@@ -179,17 +179,17 @@ Setting: South Africa.
 <details>
 <summary>Cholera</summary>
 
-**[The Impact of a One-Dose versus Two-Dose Oral Cholera Vaccine Regimen in Outbreak Settings: A Modeling Study](https://doi.org/10.1371/journal.pmed.1001867)**  
-Azman et al. (2015). *PLOS Medicine*.  
-Setting: Haiti, Guinea and Zimbabwe.
+**[Endemic and epidemic dynamics of cholera: the role of the aquatic reservoir](https://doi.org/10.1186/1471-2334-1-1)**  
+Codeço (2001). *BMC Infectious Diseases*.  
+Setting: Conceptual / not country-specific.
 
 **[Cholera transmission dynamic models for public health practitioners](https://doi.org/10.1186/1742-7622-11-1)**  
 Fung (2014). *Emerging Themes in Epidemiology*.  
 Setting: Multiple settings, including Haiti (methodological review).
 
-**[Endemic and epidemic dynamics of cholera: the role of the aquatic reservoir](https://doi.org/10.1186/1471-2334-1-1)**  
-Codeço (2001). *BMC Infectious Diseases*.  
-Setting: Conceptual / not country-specific.
+**[The Impact of a One-Dose versus Two-Dose Oral Cholera Vaccine Regimen in Outbreak Settings: A Modeling Study](https://doi.org/10.1371/journal.pmed.1001867)**  
+Azman et al. (2015). *PLOS Medicine*.  
+Setting: Haiti, Guinea and Zimbabwe.
 
 **[Stemming cholera tides in Zimbabwe through mass vaccination](https://doi.org/10.1016/j.ijid.2020.03.077)**  
 Mukandavire et al. (2020). *International Journal of Infectious Diseases*.  
@@ -288,18 +288,6 @@ Setting: Ngorongoro and Serengeti districts, Tanzania.
 <details>
 <summary>Respiratory syncytial virus (RSV)</summary>
 
-**[Modeling the impact of COVID-19 nonpharmaceutical interventions on respiratory syncytial virus transmission in South Africa](https://doi.org/10.1111/irv.13229)**  
-Bents et al. (2023). *Influenza and Other Respiratory Viruses*.  
-Setting: South Africa.
-
-**[Scenario Projections of Respiratory Syncytial Virus Hospitalizations Averted Due to New Immunizations](https://doi.org/10.1001/jamanetworkopen.2025.14622)**  
-Hansen et al. (2025). *JAMA Network Open*.  
-Setting: King County, Washington, United States.
-
-**[Protecting infants against RSV disease: an impact and cost-effectiveness comparison of long-acting monoclonal antibodies and maternal vaccination](https://doi.org/10.1016/j.lanepe.2023.100829)**  
-Hodgson et al. (2024). *The Lancet Regional Health – Europe*.  
-Setting: England and Wales, United Kingdom.
-
 **[Evaluating the next generation of RSV intervention strategies: a mathematical modelling study and cost-effectiveness analysis](https://doi.org/10.1186/s12916-020-01802-8)**  
 Hodgson et al. (2020). *BMC Medicine*.  
 Setting: England, United Kingdom.
@@ -308,36 +296,44 @@ Setting: England, United Kingdom.
 Hodgson et al. (2022). *Vaccine*.  
 Setting: England and Wales, United Kingdom.
 
+**[Modeling the impact of COVID-19 nonpharmaceutical interventions on respiratory syncytial virus transmission in South Africa](https://doi.org/10.1111/irv.13229)**  
+Bents et al. (2023). *Influenza and Other Respiratory Viruses*.  
+Setting: South Africa.
+
+**[Protecting infants against RSV disease: an impact and cost-effectiveness comparison of long-acting monoclonal antibodies and maternal vaccination](https://doi.org/10.1016/j.lanepe.2023.100829)**  
+Hodgson et al. (2024). *The Lancet Regional Health – Europe*.  
+Setting: England and Wales, United Kingdom.
+
+**[Scenario Projections of Respiratory Syncytial Virus Hospitalizations Averted Due to New Immunizations](https://doi.org/10.1001/jamanetworkopen.2025.14622)**  
+Hansen et al. (2025). *JAMA Network Open*.  
+Setting: King County, Washington, United States.
+
 </details>
 
 <details>
 <summary>COVID-19 (SARS-CoV-2)</summary>
+
+**[Response strategies for COVID-19 epidemics in African settings: a mathematical modelling study](https://doi.org/10.1186/s12916-020-01789-2)**  
+van Zandvoort et al. (2020). *BMC Medicine*.  
+Setting: Mauritius, Nigeria and Niger.
 
 <!-- DOI: 10.1126/scitranslmed.abo7081 -->
 **[SARS-CoV-2 transmission, persistence of immunity, and estimates of Omicron’s impact in South African population cohorts](https://pmc.ncbi.nlm.nih.gov/articles/PMC9161370/)**  
 Sun et al. (2022). *Science Translational Medicine*.  
 Setting: Rural and urban population cohorts, South Africa.
 
-**[Using mortuary and burial data to place COVID-19 in Lusaka, Zambia within a global context](https://doi.org/10.1038/s41467-023-39288-6)**  
-Sheppard et al. (2023). *Nature Communications*.  
-Setting: Lusaka, Zambia.
-
 **[Epidemiological impact and cost-effectiveness analysis of COVID-19 vaccination in Kenya](https://doi.org/10.1136/bmjgh-2022-009430)**  
 Orangi et al. (2022). *BMJ Global Health*.  
 Setting: Kenya.
 
-**[Response strategies for COVID-19 epidemics in African settings: a mathematical modelling study](https://doi.org/10.1186/s12916-020-01789-2)**  
-van Zandvoort et al. (2020). *BMC Medicine*.  
-Setting: Mauritius, Nigeria and Niger.
+**[Using mortuary and burial data to place COVID-19 in Lusaka, Zambia within a global context](https://doi.org/10.1038/s41467-023-39288-6)**  
+Sheppard et al. (2023). *Nature Communications*.  
+Setting: Lusaka, Zambia.
 
 </details>
 
 <details>
 <summary>Influenza</summary>
-
-**[The roles of pre-season immunity, age, viral shedding, and community exposures in shaping influenza household transmission dynamics](https://doi.org/10.1038/s41467-026-76037-x)**  
-Sauter et al. (2026). *Nature Communications*.  
-Setting: Rural and urban communities, South Africa.
 
 **[Seasonal influenza vaccination in Kenya: an economic evaluation using dynamic transmission modelling](https://doi.org/10.1186/s12916-020-01687-7)**  
 Dawa et al. (2020). *BMC Medicine*.  
@@ -346,6 +342,10 @@ Setting: Kenya.
 **[Projections of the impact of transmission-reducing pediatric influenza vaccine in South Africa using high resolution immunologic and infection data](https://www.medrxiv.org/content/10.1101/2025.04.04.25325228v1)**  
 Kleynhans et al. (2025). *medRxiv* (preprint; not peer reviewed).  
 Setting: South Africa.
+
+**[The roles of pre-season immunity, age, viral shedding, and community exposures in shaping influenza household transmission dynamics](https://doi.org/10.1038/s41467-026-76037-x)**  
+Sauter et al. (2026). *Nature Communications*.  
+Setting: Rural and urban communities, South Africa.
 
 </details>
 
@@ -359,14 +359,14 @@ Methods supporting infectious disease surveillance and modelling across pathogen
 <details>
 <summary>Nowcasting</summary>
 
-**[Nowcasting by Bayesian Smoothing: A flexible, generalizable model for real-time epidemic tracking](https://doi.org/10.1371/journal.pcbi.1007735)**  
-McGough et al. (2020). *PLOS Computational Biology*.  
-Setting: Puerto Rico (dengue) and United States (influenza-like illness).
-
 <!-- DOI: 10.1002/sim.8303 -->
 **[A modelling approach for correcting reporting delays in disease surveillance data](https://pmc.ncbi.nlm.nih.gov/articles/PMC6900153/)**  
 Bastos et al. (2019). *Statistics in Medicine*.  
 Setting: Rio de Janeiro (dengue) and Paraná (severe acute respiratory infection), Brazil.
+
+**[Nowcasting by Bayesian Smoothing: A flexible, generalizable model for real-time epidemic tracking](https://doi.org/10.1371/journal.pcbi.1007735)**  
+McGough et al. (2020). *PLOS Computational Biology*.  
+Setting: Puerto Rico (dengue) and United States (influenza-like illness).
 
 </details>
 
@@ -377,6 +377,32 @@ Setting: Rio de Janeiro (dengue) and Paraná (severe acute respiratory infection
 **[A New Framework and Software to Estimate Time-Varying Reproduction Numbers During Epidemics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816335/)**  
 Cori et al. (2013). *American Journal of Epidemiology*.  
 Setting: Germany, United States, Kosovo and Hong Kong.
+
+<!-- DOI: 10.1016/j.epidem.2019.100356 -->
+**[Improved inference of time-varying reproduction numbers during infectious disease outbreaks](https://pmc.ncbi.nlm.nih.gov/articles/PMC7105007/)**  
+Thompson et al. (2019). *Epidemics*.  
+Setting: Multiple outbreak settings (influenza, Ebola and MERS).
+
+**[Practical considerations for measuring the effective reproductive number, Rt](https://doi.org/10.1371/journal.pcbi.1008409)**  
+Gostic et al. (2020). *PLOS Computational Biology*.  
+Setting: Simulated epidemics; not country-specific.
+
+**[Estimating the time-varying reproduction number of SARS-CoV-2 using national and subnational case counts](https://doi.org/10.12688/wellcomeopenres.16006.2)**  
+Abbott et al. (2020). *Wellcome Open Research*.  
+Setting: Multiple countries and subnational regions.
+
+**[Estimating the epidemic reproduction number from temporally aggregated incidence data: A statistical modelling approach and software tool](https://doi.org/10.1371/journal.pcbi.1011439)**  
+Nash et al. (2023). *PLOS Computational Biology*.  
+Setting: United States (influenza) and United Kingdom (COVID-19).
+
+**[Estimating the time-varying reproduction number for COVID-19 in South Africa during the first four waves using multiple measures of incidence for public and private sectors across four waves](https://doi.org/10.1371/journal.pone.0287026)**  
+Bingham et al. (2023). *PLOS ONE*.  
+Setting: South Africa.
+
+<!-- DOI: 10.1371/journal.pgph.0006424 -->
+**[Evaluation and estimation of epidemic trajectories for SARS-CoV-2 from clinical and wastewater data in Gauteng Province, South Africa](https://pmc.ncbi.nlm.nih.gov/articles/PMC13152178/)**  
+Mthombothi et al. (2026). *PLOS Global Public Health*.  
+Setting: Gauteng Province, South Africa.
 
 </details>
 
