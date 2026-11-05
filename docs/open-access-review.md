@@ -4,6 +4,19 @@ Reviewed: 26 October 2026.
 
 Further additions reviewed: 5 November 2026.
 
+## Reproduction-number additions on 5 November 2026
+
+Retained Cori (2013) and added the following six papers after explicit curator approval. They are listed once under Modelling and surveillance methods / Reproduction-number estimation. No EpiFilter, EpiLPS or epinowcast papers were added.
+
+| Entry | DOI | Full-text evidence and methodological role |
+| --- | --- | --- |
+| Thompson et al. (2019) | 10.1016/j.epidem.2019.100356 | [Published journal article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7105007/); EpiEstim extension for serial-interval uncertainty and imported/local infections |
+| Nash et al. (2023) | 10.1371/journal.pcbi.1011439 | [Publisher open access](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011439); EpiEstim extension to temporally aggregated incidence; US influenza and UK COVID-19 examples |
+| Bingham et al. (2023) | 10.1371/journal.pone.0287026 | [Publisher open access](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0287026); South African EpiEstim application comparing cases, hospitalisations and deaths |
+| Gostic et al. (2020) | 10.1371/journal.pcbi.1008409 | [Publisher open access](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008409); methodological comparison and practical considerations across estimation approaches; maintained page links a 2021 correction. The published PMC record is PMC7728287, not the separate preprint record PMC7325187 |
+| Abbott et al. (2020), version 2 | 10.12688/wellcomeopenres.16006.2 | [Published versioned Wellcome Open Research article](https://wellcomeopenresearch.org/articles/5-112/v2); [legal institutional version-2 PDF](https://researchonline.lshtm.ac.uk/id/eprint/4659147/1/7dabaec7-3b48-48df-accd-96e177b67ba4_16006_-_sam_abbott_v2.pdf); foundational reference cited by [EpiNow2's official documentation](https://epiforecasts.io/EpiNow2/). Uses open post-publication peer review; version-specific review status should be read on the publisher record. Direct automated publisher extraction was unavailable |
+| Mthombothi et al. (2026) | 10.1371/journal.pgph.0006424 | [Published open-access full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13152178/); [author-institution publication record](https://www.research-collection.ethz.ch/entities/publication/3bb3f9c7-3c07-4add-8d25-766d54a54f72); EpiNow2 for clinical data and EpiSewer for wastewater in Gauteng. Published 7 May 2026 |
+
 Added Sun et al. (2022), [SARS-CoV-2 transmission, persistence of immunity, and estimates of Omicron’s impact in South African population cohorts](https://pmc.ncbi.nlm.nih.gov/articles/PMC9161370/), Science Translational Medicine, DOI 10.1126/scitranslmed.abo7081, following curator feedback. The published journal article is freely available in PMC and was previously verified in the South Africa review. It combines cohort data with mathematical transmission models of Omicron and subsequent-wave scenarios. Listed under COVID-19.
 
 The methods section was subsequently renamed **Modelling and surveillance methods** at the curator's request. The matching form, guidance and tests were updated. Seven further methods papers were reviewed in [methods-paper-review.md](methods-paper-review.md) and added following curator approval.
