@@ -6,7 +6,7 @@
     {
       "type": "markdown",
       "attributes": {
-        "value": "Suggest a published, open access transmission modelling paper for the reading collection. Preprints and economic evaluations without a transmission model are outside scope. A GitHub account is enough; editing access is not needed. Your suggestion will be prepared as a README update for curator review. Please do not upload a PDF."
+        "value": "Suggest a published, open access paper for the reading collection: a transmission modelling case study for a disease section, or a paper for the Modelling and surveillance methods section. Methods papers should support infectious disease surveillance or modelling. Preprints and economic evaluations without a transmission model are outside scope. A GitHub account is enough; editing access is not needed. Your suggestion will be prepared as a README update for curator review. Please do not upload a PDF."
       }
     },
     {
@@ -38,59 +38,33 @@
       "id": "category",
       "attributes": {
         "label": "Disease category",
+        "description": "Choose a disease section or methods topic. If your topic is not listed, open a general issue to suggest a new section.",
         "options": [
           "Viral haemorrhagic fevers — Ebola virus disease",
           "Viral haemorrhagic fevers — Lassa fever",
-          "Viral haemorrhagic fevers — Marburg virus disease",
-          "Viral haemorrhagic fevers — Crimean–Congo haemorrhagic fever",
-          "Viral haemorrhagic fevers — Rift Valley fever",
           "Vector-borne diseases — Malaria",
           "Vector-borne diseases — Yellow fever",
           "Vector-borne diseases — Dengue",
-          "Vector-borne diseases — Chikungunya",
-          "Vector-borne diseases — Zika virus disease",
-          "Vector-borne diseases — West Nile virus disease",
-          "Vector-borne diseases — Japanese encephalitis",
-          "Vector-borne diseases — Leishmaniasis",
           "Vaccine-preventable bacterial and viral infections — Meningococcal disease",
           "Vaccine-preventable bacterial and viral infections — Measles",
-          "Vaccine-preventable bacterial and viral infections — Poliomyelitis",
-          "Vaccine-preventable bacterial and viral infections — Rubella",
-          "Vaccine-preventable bacterial and viral infections — Pertussis",
-          "Vaccine-preventable bacterial and viral infections — Diphtheria",
-          "Vaccine-preventable bacterial and viral infections — Pneumococcal disease",
           "Vaccine-preventable bacterial and viral infections — Rotavirus",
           "Vaccine-preventable bacterial and viral infections — Hepatitis B",
           "Waterborne and enteric infections — Cholera",
-          "Waterborne and enteric infections — Typhoid and paratyphoid fever",
-          "Waterborne and enteric infections — Shigellosis",
-          "Waterborne and enteric infections — Hepatitis A",
-          "Waterborne and enteric infections — Hepatitis E",
-          "Waterborne and enteric infections — Other diarrhoeal diseases",
           "Mycobacterial infections — Tuberculosis",
-          "Mycobacterial infections — Leprosy",
           "HIV and sexually transmitted infections — HIV",
-          "HIV and sexually transmitted infections — Syphilis",
-          "HIV and sexually transmitted infections — Gonorrhoea",
-          "HIV and sexually transmitted infections — Human papillomavirus (HPV)",
           "Neglected tropical diseases — Human African trypanosomiasis (sleeping sickness)",
-          "Neglected tropical diseases — Schistosomiasis",
-          "Neglected tropical diseases — Onchocerciasis",
-          "Neglected tropical diseases — Lymphatic filariasis",
-          "Neglected tropical diseases — Trachoma",
           "Neglected tropical diseases — Soil-transmitted helminth infections",
           "Neglected tropical diseases — Rabies",
           "Respiratory viruses — Respiratory syncytial virus (RSV)",
           "Respiratory viruses — COVID-19 (SARS-CoV-2)",
           "Respiratory viruses — Influenza",
-          "Emerging and zoonotic infections — MERS coronavirus",
-          "Emerging and zoonotic infections — SARS-CoV-1",
-          "Emerging and zoonotic infections — Mpox",
-          "Emerging and zoonotic infections — Nipah virus disease",
-          "Emerging and zoonotic infections — Avian influenza",
-          "Emerging and zoonotic infections — Plague",
-          "Emerging and zoonotic infections — Anthrax",
-          "Other"
+          "Modelling and surveillance methods — Nowcasting",
+          "Modelling and surveillance methods — Reproduction-number estimation",
+          "Modelling and surveillance methods — Superspreading and outbreak risk",
+          "Modelling and surveillance methods — Contact patterns and age structure",
+          "Modelling and surveillance methods — Forecast evaluation",
+          "Modelling and surveillance methods — Probabilistic forecasting",
+          "Modelling and surveillance methods — Genomic and epidemiological inference"
         ]
       },
       "validations": {
@@ -162,8 +136,8 @@
       "id": "decision",
       "attributes": {
         "label": "Public health decision",
-        "description": "Briefly describe the decision this model informs (for curator review only).",
-        "placeholder": "For example, choosing between maternal vaccination and infant monoclonal antibodies."
+        "description": "Briefly describe the decision this model informs, or how a method supports infectious disease surveillance or modelling (for curator review only).",
+        "placeholder": "For example, choosing between immunisation strategies, or correcting reporting delays for outbreak surveillance."
       },
       "validations": {
         "required": true

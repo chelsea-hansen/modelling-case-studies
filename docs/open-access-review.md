@@ -2,6 +2,38 @@
 
 Reviewed: 26 October 2026.
 
+Further additions reviewed: 5 November 2026.
+
+The methods section was subsequently renamed **Modelling and surveillance methods** at the curator's request. The matching form, guidance and tests were updated. Seven further methods papers were reviewed in [methods-paper-review.md](methods-paper-review.md) and added following curator approval.
+
+## Methods additions on 5 November 2026
+
+| Entry | DOI | Full-text evidence / route |
+| --- | --- | --- |
+| Cori et al. (2013), reproduction numbers | 10.1093/aje/kwt133 | [Published article full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816335/) |
+| Lloyd-Smith et al. (2005), superspreading | 10.1038/nature04153 | [Legal free full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7094981/); no general reuse licence asserted |
+| Prem et al. (2021), contact matrices | 10.1371/journal.pcbi.1009098 | [Publisher open access](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009098); maintained page links a 2024 correction |
+| Bracher et al. (2021), forecast evaluation | 10.1371/journal.pcbi.1008618 | [Publisher open-access Perspective](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008618); maintained page links a 2022 correction |
+| Ray et al. (2017), probabilistic forecasting | 10.1002/sim.7488 | [Legal author manuscript of the journal article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5771499/) |
+| Jombart et al. (2014), genomic/epidemiological inference | 10.1371/journal.pcbi.1003457 | [Publisher open access](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003457) |
+| Bastos et al. (2019), reporting delays | 10.1002/sim.8303 | [Published open-access article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6900153/) |
+
+These are published methods papers, not additional preprint exceptions. Their methodological scope and disease examples are distinguished in the review. McGough and Bastos share Nowcasting; each other new topic has one entry. The disease sections retain all existing papers.
+
+## Additions on 5 November 2026
+
+| Entry | DOI | Full-text evidence / route |
+| --- | --- | --- |
+| Hladish et al. (2018), dengue IRS | 10.1371/journal.pntd.0006570 | [PLOS Neglected Tropical Diseases published open access](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0006570); Yucatán, Mexico |
+| Lo Iacono et al. (2015), Lassa transmission sources | 10.1371/journal.pntd.0003398 | [PLOS Neglected Tropical Diseases published open access](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0003398); Sierra Leone hospital data and published outbreak evidence |
+| D’Silva and Eisenberg (2017), spatial Ebola | 10.1016/j.jtbi.2017.05.034 | [Legal journal-article manuscript in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5576591/); Guinea, Liberia and Sierra Leone; [PubMed journal record](https://pubmed.ncbi.nlm.nih.gov/28551366/) |
+| Boni et al. (2008), malaria resistance | 10.1073/pnas.0804628105 | [Published article full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2544604/); generic malaria-endemic simulations |
+| Azman et al. (2015), cholera dose allocation | 10.1371/journal.pmed.1001867 | [PLOS Medicine published open access](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001867); outbreak applications in Haiti, Guinea and Zimbabwe |
+| Anderson et al. (2014), STH treatment | 10.1098/rstb.2013.0435 | [Published article full text in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4024228/); generic endemic simulations |
+| McGough et al. (2020), nowcasting | 10.1371/journal.pcbi.1007735 | [PLOS Computational Biology published open access](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007735); dengue in Puerto Rico and influenza-like illness in the United States |
+
+Added the six approved disease case studies and McGough. McGough is a statistical methods paper, not a mechanistic transmission case study, and is listed once under the new Cross-cutting methods / Nowcasting section. Removed empty pathogen and family sections at the curator's request while preserving the nested collapsed structure and Ebola-first order. Submission guidance now explicitly accommodates methods papers, and the generated form follows the remaining sections. No participant proposals or project-specific analysis were added to the public reading list.
+
 The collection uses an access-first inclusion rule: readers must be able to read a legal full text without payment or institutional sign-in. This includes publisher open access and green access through publisher-authorised repository manuscripts. It does not imply that every paper has a Creative Commons licence or identical reuse permissions. Check the rights statement before reusing figures or substantial text.
 
 Publisher records, PubMed and publisher/repository full texts were used to check the entries. Some automated requests were blocked by browser checks; these are not evidence of a paywall. This is a dated editorial review, not a continuous availability monitor.

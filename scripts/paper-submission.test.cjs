@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { ACCESS, FIELDS, categories, prepare, run } = require('./paper-submission.cjs');
 const readme = fs.readFileSync(path.join(__dirname, '..', 'README.md'), 'utf8');
-const category = 'Neglected tropical diseases — Schistosomiasis';
+const category = 'Vector-borne diseases — Dengue';
 
 function submission(overrides = {}, eol = '\n') {
   const paper = {
@@ -21,16 +21,17 @@ function submission(overrides = {}, eol = '\n') {
 }
 
 test('adds a paper only inside the selected empty section and preserves all other content', () => {
-  const { updated } = prepare(readme, submission());
+  const fixture = '<details>\n<summary><strong>Neglected tropical diseases</strong></summary>\n\n<details>\n<summary>Schistosomiasis</summary>\n\n<!-- Add papers here using the template at the bottom of this file. -->\n\n</details>\n\n</details>\n';
+  const { updated } = prepare(fixture, submission({ category: 'Neglected tropical diseases — Schistosomiasis' }));
   const start = updated.indexOf('<summary>Schistosomiasis</summary>');
   const end = updated.indexOf('</details>', start);
   assert.match(updated.slice(start, end), /A new modelling study/);
   assert.doesNotMatch(updated.slice(start, end), /Add papers here/);
-  assert.equal(updated.slice(0, start), readme.slice(0, readme.indexOf('<summary>Schistosomiasis</summary>')));
-  assert.equal(updated.slice(end), readme.slice(readme.indexOf('</details>', readme.indexOf('<summary>Schistosomiasis</summary>'))));
+  assert.equal(updated.slice(0, start), fixture.slice(0, fixture.indexOf('<summary>Schistosomiasis</summary>')));
+  assert.equal(updated.slice(end), fixture.slice(fixture.indexOf('</details>', fixture.indexOf('<summary>Schistosomiasis</summary>'))));
   assert.match(updated, /<!-- DOI: 10\.1234\/example -->/);
   assert.match(updated, /Example et al\. \(2024\)\. \*Example Journal\*\.  \r?\nSetting: Kenya\./);
-  assert.equal(categories(updated).length, categories(readme).length);
+  assert.equal(categories(updated).length, categories(fixture).length);
 });
 
 test('appends to a populated section without removing existing papers', () => {
@@ -42,11 +43,23 @@ test('appends to a populated section without removing existing papers', () => {
 });
 
 test('adds a paper directly under Other without creating subheadings', () => {
-  const { updated } = prepare(readme, submission({ category: 'Other' }));
+  const fixture = '<details>\n<summary><strong>Other</strong></summary>\n\n<!-- Add papers here using the template at the bottom of this file. -->\n\n</details>\n';
+  const { updated } = prepare(fixture, submission({ category: 'Other' }));
   const part = updated.split('<summary><strong>Other</strong></summary>')[1].split('</details>')[0];
   assert.match(part, /A new modelling study/);
   assert.doesNotMatch(part, /<details>|<summary>/);
   assert.ok(categories(updated).some(item => item.category === 'Other'));
+});
+
+test('adds a methods paper to Nowcasting without changing disease sections', () => {
+  const { updated } = prepare(readme, submission({ category: 'Modelling and surveillance methods — Nowcasting' }));
+  const start = readme.indexOf('<summary>Nowcasting</summary>');
+  const end = readme.indexOf('</details>', start);
+  const updatedEnd = updated.indexOf('</details>', start);
+  assert.equal(updated.slice(0, start), readme.slice(0, start));
+  assert.equal(updated.slice(updatedEnd), readme.slice(end));
+  assert.match(updated.slice(start, updatedEnd), /McGough et al\./);
+  assert.match(updated.slice(start, updatedEnd), /A new modelling study/);
 });
 
 test('preserves Windows line endings and accepts Windows issue text', () => {

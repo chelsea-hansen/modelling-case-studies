@@ -1,8 +1,8 @@
 # Modelling for Public Health Decision-Making
 
-A growing collection of open access papers showing how infectious disease transmission modelling can inform public health decisions, organised by disease family and pathogen. The collection prioritises studies from sub-Saharan Africa. For respiratory viruses, we also include examples from North America and Europe.
+A growing collection of open access papers showing how infectious disease transmission modelling can inform public health decisions, organised by disease family and pathogen. The collection prioritises studies from sub-Saharan Africa, both other locations are included where helpful.
 
-Paper titles link to full texts that can be read without payment or institutional access. Reuse rights vary by paper. Empty pathogen sections are included for future additions.
+Paper titles link to full texts that can be read without payment or institutional access. Reuse rights vary by paper. Methods papers are grouped separately by topic.
 
 [Suggest a paper](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) using the submission form (GitHub sign-in required). Submissions are reviewed before appearing in the collection.
 
@@ -11,6 +11,11 @@ Paper titles link to full texts that can be read without payment or institutiona
 
 <details>
 <summary>Ebola virus disease</summary>
+
+<!-- DOI: 10.1016/j.jtbi.2017.05.034 -->
+**[Modeling spatial invasion of Ebola in West Africa](https://pmc.ncbi.nlm.nih.gov/articles/PMC5576591/)**  
+D’Silva and Eisenberg (2017). *Journal of Theoretical Biology*.  
+Setting: Guinea, Liberia and Sierra Leone.
 
 **[Measuring the impact of Ebola control measures in Sierra Leone](https://doi.org/10.1073/pnas.1508814112)**  
 Kucharski et al. (2015). *Proceedings of the National Academy of Sciences*.  
@@ -30,28 +35,9 @@ Setting: Sierra Leone.
 <details>
 <summary>Lassa fever</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Marburg virus disease</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Crimean–Congo haemorrhagic fever</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Rift Valley fever</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
+**[Using Modelling to Disentangle the Relative Contributions of Zoonotic and Anthroponotic Transmission: The Case of Lassa Fever](https://doi.org/10.1371/journal.pntd.0003398)**  
+Lo Iacono et al. (2015). *PLOS Neglected Tropical Diseases*.  
+Setting: Sierra Leone, with published Lassa fever outbreak data.
 
 </details>
 
@@ -62,6 +48,11 @@ Setting: Sierra Leone.
 
 <details>
 <summary>Malaria</summary>
+
+<!-- DOI: 10.1073/pnas.0804628105 -->
+**[Benefits of using multiple first-line therapies against malaria](https://pmc.ncbi.nlm.nih.gov/articles/PMC2544604/)**  
+Boni et al. (2008). *Proceedings of the National Academy of Sciences*.  
+Setting: Simulated malaria-endemic settings; not country-specific.
 
 **[Reducing Plasmodium falciparum Malaria Transmission in Africa: A Model-Based Evaluation of Intervention Strategies](https://doi.org/10.1371/journal.pmed.1000324)**  
 Griffin et al. (2010). *PLOS Medicine*.  
@@ -103,42 +94,9 @@ Setting: Angola and DR Congo (Kinshasa).
 <details>
 <summary>Dengue</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Chikungunya</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Zika virus disease</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>West Nile virus disease</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Japanese encephalitis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Leishmaniasis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
+**[Forecasting the effectiveness of indoor residual spraying for reducing dengue burden](https://doi.org/10.1371/journal.pntd.0006570)**  
+Hladish et al. (2018). *PLOS Neglected Tropical Diseases*.  
+Setting: Yucatán, Mexico.
 
 </details>
 
@@ -176,41 +134,6 @@ Setting: Southern Nigeria.
 **[Controlling measles using supplemental immunization activities: a mathematical model to inform optimal policy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336184/)**  
 Verguet et al. (2015). *Vaccine*.  
 Setting: Afghanistan, Burkina Faso, Ethiopia, India (including Bihar and Uttar Pradesh), Indonesia, Madagascar, Mali, Niger and Nigeria.
-
-</details>
-
-<details>
-<summary>Poliomyelitis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Rubella</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Pertussis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Diphtheria</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Pneumococcal disease</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
 
 </details>
 
@@ -256,6 +179,10 @@ Setting: South Africa.
 <details>
 <summary>Cholera</summary>
 
+**[The Impact of a One-Dose versus Two-Dose Oral Cholera Vaccine Regimen in Outbreak Settings: A Modeling Study](https://doi.org/10.1371/journal.pmed.1001867)**  
+Azman et al. (2015). *PLOS Medicine*.  
+Setting: Haiti, Guinea and Zimbabwe.
+
 **[Cholera transmission dynamic models for public health practitioners](https://doi.org/10.1186/1742-7622-11-1)**  
 Fung (2014). *Emerging Themes in Epidemiology*.  
 Setting: Multiple settings, including Haiti (methodological review).
@@ -267,41 +194,6 @@ Setting: Conceptual / not country-specific.
 **[Stemming cholera tides in Zimbabwe through mass vaccination](https://doi.org/10.1016/j.ijid.2020.03.077)**  
 Mukandavire et al. (2020). *International Journal of Infectious Diseases*.  
 Setting: Zimbabwe.
-
-</details>
-
-<details>
-<summary>Typhoid and paratyphoid fever</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Shigellosis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Hepatitis A</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Hepatitis E</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Other diarrhoeal diseases</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
 
 </details>
 
@@ -332,13 +224,6 @@ Setting: South Africa.
 
 </details>
 
-<details>
-<summary>Leprosy</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
 </details>
 
 <details>
@@ -350,27 +235,6 @@ Setting: South Africa.
 **[HPTN 071 (PopART): A Cluster-Randomized Trial of the Population Impact of an HIV Combination Prevention Intervention Including Universal Testing and Treatment: Mathematical Model](https://doi.org/10.1371/journal.pone.0084511)**  
 Cori et al. (2014). *PLOS ONE*.  
 Setting: Zambia and South Africa.
-
-</details>
-
-<details>
-<summary>Syphilis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Gonorrhoea</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Human papillomavirus (HPV)</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
 
 </details>
 
@@ -389,35 +253,12 @@ Setting: Yasa-Bonga and Mosango health zones, Democratic Republic of the Congo.
 </details>
 
 <details>
-<summary>Schistosomiasis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Onchocerciasis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Lymphatic filariasis</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Trachoma</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
 <summary>Soil-transmitted helminth infections</summary>
+
+<!-- DOI: 10.1098/rstb.2013.0435 -->
+**[The coverage and frequency of mass drug administration required to eliminate persistent transmission of soil-transmitted helminths](https://pmc.ncbi.nlm.nih.gov/articles/PMC4024228/)**  
+Anderson et al. (2014). *Philosophical Transactions of the Royal Society B: Biological Sciences*.  
+Setting: Simulated endemic settings; not country-specific.
 
 **[Sampling strategies for monitoring and evaluation of morbidity targets for soil-transmitted helminths](https://doi.org/10.1371/journal.pntd.0007514)**  
 Giardina et al. (2019). *PLOS Neglected Tropical Diseases*.  
@@ -506,63 +347,80 @@ Setting: South Africa.
 </details>
 
 <details>
-<summary><strong>Emerging and zoonotic infections</strong></summary>
+<summary><strong>Modelling and surveillance methods</strong></summary>
+
+Methods supporting infectious disease surveillance and modelling across pathogens, including statistical approaches that complement transmission models.
 
 <details>
-<summary>MERS coronavirus</summary>
+<summary>Nowcasting</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
+**[Nowcasting by Bayesian Smoothing: A flexible, generalizable model for real-time epidemic tracking](https://doi.org/10.1371/journal.pcbi.1007735)**  
+McGough et al. (2020). *PLOS Computational Biology*.  
+Setting: Puerto Rico (dengue) and United States (influenza-like illness).
+
+<!-- DOI: 10.1002/sim.8303 -->
+**[A modelling approach for correcting reporting delays in disease surveillance data](https://pmc.ncbi.nlm.nih.gov/articles/PMC6900153/)**  
+Bastos et al. (2019). *Statistics in Medicine*.  
+Setting: Rio de Janeiro (dengue) and Paraná (severe acute respiratory infection), Brazil.
 
 </details>
 
 <details>
-<summary>SARS-CoV-1</summary>
+<summary>Reproduction-number estimation</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Mpox</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
+<!-- DOI: 10.1093/aje/kwt133 -->
+**[A New Framework and Software to Estimate Time-Varying Reproduction Numbers During Epidemics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816335/)**  
+Cori et al. (2013). *American Journal of Epidemiology*.  
+Setting: Germany, United States, Kosovo and Hong Kong.
 
 </details>
 
 <details>
-<summary>Nipah virus disease</summary>
+<summary>Superspreading and outbreak risk</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Avian influenza</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
+<!-- DOI: 10.1038/nature04153 -->
+**[Superspreading and the effect of individual variation on disease emergence](https://pmc.ncbi.nlm.nih.gov/articles/PMC7094981/)**  
+Lloyd-Smith et al. (2005). *Nature*.  
+Setting: Multiple historical outbreak settings.
 
 </details>
 
 <details>
-<summary>Plague</summary>
+<summary>Contact patterns and age structure</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
-
-<details>
-<summary>Anthrax</summary>
-
-<!-- Add papers here using the template at the bottom of this file. -->
-
-</details>
+**[Projecting contact matrices in 177 geographical regions: An update and comparison with empirical data for the COVID-19 era](https://doi.org/10.1371/journal.pcbi.1009098)**  
+Prem et al. (2021). *PLOS Computational Biology*.  
+Setting: 177 geographical regions worldwide.
 
 </details>
 
 <details>
-<summary><strong>Other</strong></summary>
+<summary>Forecast evaluation</summary>
 
-<!-- Add papers here using the template at the bottom of this file. -->
+**[Evaluating epidemic forecasts in an interval format](https://doi.org/10.1371/journal.pcbi.1008618)**  
+Bracher et al. (2021). *PLOS Computational Biology*.  
+Setting: General forecasting methods, illustrated with United States COVID-19 forecasts.
+
+</details>
+
+<details>
+<summary>Probabilistic forecasting</summary>
+
+<!-- DOI: 10.1002/sim.7488 -->
+**[Infectious disease prediction with kernel conditional density estimation](https://pmc.ncbi.nlm.nih.gov/articles/PMC5771499/)**  
+Ray et al. (2017). *Statistics in Medicine*.  
+Setting: San Juan, Puerto Rico (dengue), and United States (influenza-like illness).
+
+</details>
+
+<details>
+<summary>Genomic and epidemiological inference</summary>
+
+**[Bayesian Reconstruction of Disease Outbreaks by Combining Epidemiologic and Genomic Data](https://doi.org/10.1371/journal.pcbi.1003457)**  
+Jombart et al. (2014). *PLOS Computational Biology*.  
+Setting: Simulated outbreaks and the 2003 SARS outbreak in Singapore.
+
+</details>
 
 </details>
 
@@ -570,13 +428,13 @@ Setting: South Africa.
 
 ## Adding a paper
 
-[Use the submission form](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) to paste a publication link, select a disease category, and enter the title, authors, year, journal and setting. Include a freely accessible full-text link if the publication link is paywalled. A proposed README addition is prepared automatically for curator review; the public list changes only when the curator accepts it. A GitHub account is required, but repository editing access is not.
+[Use the submission form](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) to paste a publication link, select a disease or methods topic, and enter the title, authors, year, journal and setting. Include a freely accessible full-text link if the publication link is paywalled. A proposed README addition is prepared automatically for curator review; the public list changes only when the curator accepts it. A GitHub account is required, but repository editing access is not. If the topic is not listed, [open a general issue](https://github.com/chelsea-hansen/modelling-case-studies/issues/new) to suggest a new section.
 
-Only suggest published journal articles with a legally available full text that readers can access without payment or institutional sign-in. Preprints are generally excluded; the Kleynhans influenza study is included as an explicitly labelled curator-selected exception. Select transmission modelling studies addressing a concrete public health decision; economic evaluations without a transmission model are outside the scope of the case-study collection. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
+Only suggest published journal articles with a legally available full text that readers can access without payment or institutional sign-in. Preprints are generally excluded; the Kleynhans influenza study is included as an explicitly labelled curator-selected exception. For disease sections, select transmission modelling studies addressing a concrete public health decision; economic evaluations without a transmission model are outside the scope of the case-study collection. Methods papers may cover statistical approaches supporting infectious disease surveillance and modelling. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
 
 To add a paper manually:
 
-Open `README.md` in GitHub (pencil icon) or RStudio, find the appropriate pathogen, and paste the following three lines immediately above its `</details>` closing tag. Replace the sample information:
+Open `README.md` in GitHub (pencil icon) or RStudio, find the appropriate pathogen or methods topic, and paste the following three lines immediately above its `</details>` closing tag. Replace the sample information:
 
 ```markdown
 **[Full paper title](https://doi.org/DOI-HERE)**  
@@ -588,4 +446,4 @@ The two spaces at the end of the first two lines create line breaks on GitHub. T
 
 Use a publisher open access link or a legal repository full-text link for the title. If using a repository link, preserve the DOI in an HTML comment above the entry: `<!-- DOI: 10.xxxx/example -->`.
 
-> **Note:** This is a working reading list, not a systematic review. Publication details, study settings and full-text access were reviewed on 26 October 2026; see the [access review](docs/open-access-review.md). The original Fung and Codeço papers are retained as methodological background from the course reading list.
+> **Note:** This is a working reading list, not a systematic review. Publication details, study settings and full-text access were reviewed on 26 October 2026, with further additions reviewed on 5 November 2026; see the [access review](docs/open-access-review.md). The original Fung and Codeço papers are retained as methodological background from the course reading list.
