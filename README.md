@@ -98,6 +98,19 @@ Setting: Angola and DR Congo (Kinshasa).
 Hladish et al. (2018). *PLOS Neglected Tropical Diseases*.  
 Setting: Yucatán, Mexico.
 
+<!-- DOI: 10.1016/S2542-5196(24)00272-9 -->
+**[Dengue virus importation risks in Africa: a modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11649930/)**  
+Poongavanan et al. (2024). *The Lancet Planetary Health*.  
+Setting: Africa (multi-country).
+
+**[Mathematical modeling of the 2023 dengue outbreak in the Centre Region of Burkina Faso: Parameter estimation and assessment of control strategies](https://doi.org/10.3934/mbe.2026003)**  
+Tinde et al. (2026). *Mathematical Biosciences and Engineering*.  
+Setting: Centre Region, Burkina Faso.
+
+**[Probabilistic forecasting of monthly dengue cases using epidemiological and climate signals: A BiLSTM-Negative Binomial Model versus Mechanistic and Count-Model Baselines](https://doi.org/10.1371/journal.pgph.0005404)**  
+Sesay et al. (2026). *PLOS Global Public Health*.  
+Setting: Freetown, Sierra Leone.
+
 </details>
 
 </details>
