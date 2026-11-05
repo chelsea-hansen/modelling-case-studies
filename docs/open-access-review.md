@@ -4,6 +4,8 @@ Reviewed: 26 October 2026.
 
 Further additions reviewed: 5 November 2026.
 
+Added Sun et al. (2022), [SARS-CoV-2 transmission, persistence of immunity, and estimates of Omicron’s impact in South African population cohorts](https://pmc.ncbi.nlm.nih.gov/articles/PMC9161370/), Science Translational Medicine, DOI 10.1126/scitranslmed.abo7081, following curator feedback. The published journal article is freely available in PMC and was previously verified in the South Africa review. It combines cohort data with mathematical transmission models of Omicron and subsequent-wave scenarios. Listed under COVID-19.
+
 The methods section was subsequently renamed **Modelling and surveillance methods** at the curator's request. The matching form, guidance and tests were updated. Seven further methods papers were reviewed in [methods-paper-review.md](methods-paper-review.md) and added following curator approval.
 
 ## Methods additions on 5 November 2026

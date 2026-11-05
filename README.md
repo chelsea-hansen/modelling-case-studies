@@ -313,6 +313,11 @@ Setting: England and Wales, United Kingdom.
 <details>
 <summary>COVID-19 (SARS-CoV-2)</summary>
 
+<!-- DOI: 10.1126/scitranslmed.abo7081 -->
+**[SARS-CoV-2 transmission, persistence of immunity, and estimates of Omicron’s impact in South African population cohorts](https://pmc.ncbi.nlm.nih.gov/articles/PMC9161370/)**  
+Sun et al. (2022). *Science Translational Medicine*.  
+Setting: Rural and urban population cohorts, South Africa.
+
 **[Using mortuary and burial data to place COVID-19 in Lusaka, Zambia within a global context](https://doi.org/10.1038/s41467-023-39288-6)**  
 Sheppard et al. (2023). *Nature Communications*.  
 Setting: Lusaka, Zambia.
