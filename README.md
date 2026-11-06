@@ -158,6 +158,10 @@ Setting: Niger.
 Verguet et al. (2015). *Vaccine*.  
 Setting: Afghanistan, Burkina Faso, Ethiopia, India (including Bihar and Uttar Pradesh), Indonesia, Madagascar, Mali, Niger and Nigeria.
 
+**[Impact on Epidemic Measles of Vaccination Campaigns Triggered by Disease Outbreaks or Serosurveys: A Modeling Study](https://doi.org/10.1371/journal.pmed.1002144)**  
+Lessler et al. (2016). *PLOS Medicine*.  
+Setting: Simulated settings reflecting Nepal, Niger, Yemen and Zambia.
+
 **[The geography of measles vaccination in the African Great Lakes region](https://doi.org/10.1038/ncomms15585)**  
 Takahashi et al. (2017). *Nature Communications*.  
 Setting: Burundi, Democratic Republic of the Congo, Kenya, Malawi, Mozambique, Rwanda, Tanzania, Uganda, Zambia and Zimbabwe.
@@ -165,6 +169,11 @@ Setting: Burundi, Democratic Republic of the Congo, Kenya, Malawi, Mozambique, R
 **[Sub-national variation in measles vaccine coverage and outbreak risk: a case study from a 2010 outbreak in Malawi](https://doi.org/10.1186/s12889-018-5628-x)**  
 Kundrick et al. (2018). *BMC Public Health*.  
 Setting: Malawi.
+
+<!-- DOI: 10.1016/j.vaccine.2018.12.012 -->
+**[Characterizing the impact of spatial clustering of susceptibility for measles elimination](https://pmc.ncbi.nlm.nih.gov/articles/PMC6348711/)**  
+Truelove et al. (2019). *Vaccine*.  
+Setting: Simulated populations, with an application to Tanzania.
 
 <!-- DOI: 10.1016/j.epidem.2022.100647 -->
 **[Impact of disruptions to routine vaccination programs, quantifying burden of measles, and mapping targeted supplementary immunization activities](https://pmc.ncbi.nlm.nih.gov/articles/PMC9742850/)**  
@@ -174,6 +183,14 @@ Setting: Zambia.
 **[Estimating the Impact of Vaccination Campaigns on Measles Transmission in Somalia](https://doi.org/10.3390/vaccines12030314)**  
 Thakkar et al. (2024). *Vaccines*.  
 Setting: Somalia.
+
+**[Optimal Timing Regularly Outperforms Higher Coverage in Preventative Measles Supplementary Immunization Campaigns](https://doi.org/10.3390/vaccines12070820)**  
+Rosenfeld et al. (2024). *Vaccines*.  
+Setting: Simulated high-burden settings using Nigerian age-specific mortality, with global campaign timing data.
+
+**[Fitting dynamic measles models to subnational case notification data from Ethiopia: Methodological challenges and key considerations](https://doi.org/10.1371/journal.pcbi.1012922)**  
+Sbarra et al. (2025). *PLOS Computational Biology*.  
+Setting: Ethiopia.
 
 **[Routine immunization intensification, vaccination campaigns, and measles transmission in Southern Nigeria](https://doi.org/10.1371/journal.pone.0341016)**  
 Thakkar et al. (2026). *PLOS ONE*.  
