@@ -20,6 +20,20 @@ Setting: Sierra Leone.
 Kucharski et al. (2015). *Emerging Infectious Diseases*.  
 Setting: Sierra Leone.
 
+<!-- DOI: 10.1016/S1473-3099(14)71074-6 -->
+**[Spatiotemporal spread of the 2014 outbreak of Ebola virus disease in Liberia and the effectiveness of non-pharmaceutical interventions: a computational modelling analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4409131/)**  
+Merler et al. (2015). *The Lancet Infectious Diseases*.  
+Setting: Liberia.
+
+<!-- DOI: 10.1098/rsos.160294 -->
+**[Spatial spread of the West Africa Ebola epidemic](https://pmc.ncbi.nlm.nih.gov/articles/PMC5108957/)**  
+Kramer et al. (2016). *Royal Society Open Science*.  
+Setting: Guinea, Liberia, Sierra Leone and neighbouring West African countries.
+
+**[Spatiotemporal Analysis of the 2014 Ebola Epidemic in West Africa](https://doi.org/10.1371/journal.pcbi.1005210)**  
+Backer and Wallinga (2016). *PLOS Computational Biology*.  
+Setting: Guinea, Liberia and Sierra Leone.
+
 <!-- DOI: 10.1016/j.jtbi.2017.05.034 -->
 **[Modeling spatial invasion of Ebola in West Africa](https://pmc.ncbi.nlm.nih.gov/articles/PMC5576591/)**  
 D’Silva and Eisenberg (2017). *Journal of Theoretical Biology*.  
@@ -30,9 +44,13 @@ Setting: Guinea, Liberia and Sierra Leone.
 <details>
 <summary>Lassa fever</summary>
 
-**[Using Modelling to Disentangle the Relative Contributions of Zoonotic and Anthroponotic Transmission: The Case of Lassa Fever](https://doi.org/10.1371/journal.pntd.0003398)**  
-Lo Iacono et al. (2015). *PLOS Neglected Tropical Diseases*.  
-Setting: Sierra Leone, with published Lassa fever outbreak data.
+**[Modelling seasonality of Lassa fever incidences and vector dynamics in Nigeria](https://doi.org/10.1371/journal.pntd.0011543)**  
+McKendrick et al. (2023). *PLOS Neglected Tropical Diseases*.  
+Setting: Nigeria.
+
+**[Health and economic impacts of Lassa vaccination campaigns in West Africa](https://doi.org/10.1038/s41591-024-03232-y)**  
+Smith et al. (2024). *Nature Medicine*.  
+Setting: Continental West Africa (15 countries).
 
 </details>
 
@@ -130,10 +148,28 @@ Setting: African meningitis belt.
 Grais et al. (2008). *Journal of the Royal Society Interface*.  
 Setting: Niamey, Niger.
 
+<!-- DOI: 10.1038/nature06509 -->
+**[The dynamics of measles in sub-Saharan Africa](https://scienceportal.msf.org/assets/dynamics-measles-sub-saharan-africa)**  
+Ferrari et al. (2008). *Nature*.  
+Setting: Niger.
+
 <!-- DOI: 10.1016/j.vaccine.2014.11.050 -->
 **[Controlling measles using supplemental immunization activities: a mathematical model to inform optimal policy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336184/)**  
 Verguet et al. (2015). *Vaccine*.  
 Setting: Afghanistan, Burkina Faso, Ethiopia, India (including Bihar and Uttar Pradesh), Indonesia, Madagascar, Mali, Niger and Nigeria.
+
+**[The geography of measles vaccination in the African Great Lakes region](https://doi.org/10.1038/ncomms15585)**  
+Takahashi et al. (2017). *Nature Communications*.  
+Setting: Burundi, Democratic Republic of the Congo, Kenya, Malawi, Mozambique, Rwanda, Tanzania, Uganda, Zambia and Zimbabwe.
+
+**[Sub-national variation in measles vaccine coverage and outbreak risk: a case study from a 2010 outbreak in Malawi](https://doi.org/10.1186/s12889-018-5628-x)**  
+Kundrick et al. (2018). *BMC Public Health*.  
+Setting: Malawi.
+
+<!-- DOI: 10.1016/j.epidem.2022.100647 -->
+**[Impact of disruptions to routine vaccination programs, quantifying burden of measles, and mapping targeted supplementary immunization activities](https://pmc.ncbi.nlm.nih.gov/articles/PMC9742850/)**  
+Kostandova et al. (2022). *Epidemics*.  
+Setting: Zambia.
 
 **[Estimating the Impact of Vaccination Campaigns on Measles Transmission in Somalia](https://doi.org/10.3390/vaccines12030314)**  
 Thakkar et al. (2024). *Vaccines*.  
@@ -372,6 +408,11 @@ Methods supporting infectious disease surveillance and modelling across pathogen
 WHO Ebola Response Team (2014). *New England Journal of Medicine*.  
 Setting: Guinea, Liberia and Sierra Leone.
 
+<!-- DOI: 10.1098/rstb.2016.0371 -->
+**[Key data for outbreak evaluation: building on the Ebola experience](https://pmc.ncbi.nlm.nih.gov/articles/PMC5394647/)**  
+Cori et al. (2017). *Philosophical Transactions of the Royal Society B: Biological Sciences*.  
+Setting: West Africa (2013–2016 Ebola epidemic).
+
 </details>
 
 <details>
@@ -444,21 +485,16 @@ Setting: 177 geographical regions worldwide.
 </details>
 
 <details>
-<summary>Forecast evaluation</summary>
-
-**[Evaluating epidemic forecasts in an interval format](https://doi.org/10.1371/journal.pcbi.1008618)**  
-Bracher et al. (2021). *PLOS Computational Biology*.  
-Setting: General forecasting methods, illustrated with United States COVID-19 forecasts.
-
-</details>
-
-<details>
-<summary>Probabilistic forecasting</summary>
+<summary>Forecasting and prediction</summary>
 
 <!-- DOI: 10.1002/sim.7488 -->
 **[Infectious disease prediction with kernel conditional density estimation](https://pmc.ncbi.nlm.nih.gov/articles/PMC5771499/)**  
 Ray et al. (2017). *Statistics in Medicine*.  
 Setting: San Juan, Puerto Rico (dengue), and United States (influenza-like illness).
+
+**[Evaluating epidemic forecasts in an interval format](https://doi.org/10.1371/journal.pcbi.1008618)**  
+Bracher et al. (2021). *PLOS Computational Biology*.  
+Setting: General forecasting methods, illustrated with United States COVID-19 forecasts.
 
 </details>
 
