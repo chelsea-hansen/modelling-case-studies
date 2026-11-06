@@ -12,11 +12,6 @@ Paper titles link to full texts that can be read without payment or institutiona
 <details>
 <summary>Ebola virus disease</summary>
 
-<!-- DOI: 10.1056/NEJMoa1411100 -->
-**[Ebola Virus Disease in West Africa—The First 9 Months of the Epidemic and Forward Projections](https://pmc.ncbi.nlm.nih.gov/articles/PMC4235004/)**  
-WHO Ebola Response Team (2014). *New England Journal of Medicine*.  
-Setting: Guinea, Liberia and Sierra Leone.
-
 **[Measuring the impact of Ebola control measures in Sierra Leone](https://doi.org/10.1073/pnas.1508814112)**  
 Kucharski et al. (2015). *Proceedings of the National Academy of Sciences*.  
 Setting: Sierra Leone.
@@ -368,6 +363,16 @@ Setting: Rural and urban communities, South Africa.
 <summary><strong>Modelling and surveillance methods</strong></summary>
 
 Methods supporting infectious disease surveillance and modelling across pathogens, including statistical approaches that complement transmission models.
+
+<details>
+<summary>Early outbreak analytics</summary>
+
+<!-- DOI: 10.1056/NEJMoa1411100 -->
+**[Ebola Virus Disease in West Africa—The First 9 Months of the Epidemic and Forward Projections](https://pmc.ncbi.nlm.nih.gov/articles/PMC4235004/)**  
+WHO Ebola Response Team (2014). *New England Journal of Medicine*.  
+Setting: Guinea, Liberia and Sierra Leone.
+
+</details>
 
 <details>
 <summary>Nowcasting</summary>
