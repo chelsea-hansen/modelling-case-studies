@@ -471,16 +471,6 @@ Setting: Gauteng Province, South Africa.
 </details>
 
 <details>
-<summary>Superspreading and outbreak risk</summary>
-
-<!-- DOI: 10.1038/nature04153 -->
-**[Superspreading and the effect of individual variation on disease emergence](https://pmc.ncbi.nlm.nih.gov/articles/PMC7094981/)**  
-Lloyd-Smith et al. (2005). *Nature*.  
-Setting: Multiple historical outbreak settings.
-
-</details>
-
-<details>
 <summary>Contact patterns and age structure</summary>
 
 **[Projecting contact matrices in 177 geographical regions: An update and comparison with empirical data for the COVID-19 era](https://doi.org/10.1371/journal.pcbi.1009098)**  
@@ -500,15 +490,6 @@ Setting: San Juan, Puerto Rico (dengue), and United States (influenza-like illne
 **[Evaluating epidemic forecasts in an interval format](https://doi.org/10.1371/journal.pcbi.1008618)**  
 Bracher et al. (2021). *PLOS Computational Biology*.  
 Setting: General forecasting methods, illustrated with United States COVID-19 forecasts.
-
-</details>
-
-<details>
-<summary>Genomic and epidemiological inference</summary>
-
-**[Bayesian Reconstruction of Disease Outbreaks by Combining Epidemiologic and Genomic Data](https://doi.org/10.1371/journal.pcbi.1003457)**  
-Jombart et al. (2014). *PLOS Computational Biology*.  
-Setting: Simulated outbreaks and the 2003 SARS outbreak in Singapore.
 
 </details>
 
