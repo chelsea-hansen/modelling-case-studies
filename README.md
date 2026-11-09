@@ -23,7 +23,8 @@ Setting: Sierra Leone.
 <!-- DOI: 10.1016/S1473-3099(14)71074-6 -->
 **[Spatiotemporal spread of the 2014 outbreak of Ebola virus disease in Liberia and the effectiveness of non-pharmaceutical interventions: a computational modelling analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4409131/)**  
 Merler et al. (2015). *The Lancet Infectious Diseases*.  
-Setting: Liberia.
+Setting: Liberia.  
+Model type: Agent-based (individual-based) model.
 
 <!-- DOI: 10.1098/rsos.160294 -->
 **[Spatial spread of the West Africa Ebola epidemic](https://pmc.ncbi.nlm.nih.gov/articles/PMC5108957/)**  
@@ -62,35 +63,20 @@ Setting: Continental West Africa (15 countries).
 <details>
 <summary>Malaria</summary>
 
-<!-- DOI: 10.1073/pnas.0804628105 -->
-**[Benefits of using multiple first-line therapies against malaria](https://pmc.ncbi.nlm.nih.gov/articles/PMC2544604/)**  
-Boni et al. (2008). *Proceedings of the National Academy of Sciences*.  
-Setting: Simulated malaria-endemic settings; not country-specific.
-
 **[Reducing Plasmodium falciparum Malaria Transmission in Africa: A Model-Based Evaluation of Intervention Strategies](https://doi.org/10.1371/journal.pmed.1000324)**  
 Griffin et al. (2010). *PLOS Medicine*.  
-Setting: Cameroon, Democratic Republic of the Congo, Ghana, Mozambique, Tanzania and Uganda.
-
-<!-- DOI: 10.1016/S0140-6736(15)00725-4 -->
-**[Public health impact and cost-effectiveness of the RTS,S/AS01 malaria vaccine: a systematic comparison of predictions from four mathematical models](https://pmc.ncbi.nlm.nih.gov/articles/PMC4723722/)**  
-Penny et al. (2016). *The Lancet*.  
-Setting: Malaria-endemic African settings.
-
-**[Modelling the cost-effectiveness of introducing the RTS,S malaria vaccine relative to scaling up other malaria interventions in sub-Saharan Africa](https://doi.org/10.1136/bmjgh-2016-000090)**  
-Winskill et al. (2017). *BMJ Global Health*.  
-Setting: Sub-Saharan Africa.
+Setting: Cameroon, Democratic Republic of the Congo, Ghana, Mozambique, Tanzania and Uganda.  
+Model type: Agent-based (individual-based) model.
 
 **[Sub-national tailoring of malaria interventions in Mainland Tanzania: simulation of the impact of strata-specific intervention combinations using modelling](https://doi.org/10.1186/s12936-022-04099-5)**  
 Runge et al. (2022). *Malaria Journal*.  
-Setting: Mainland Tanzania.
+Setting: Mainland Tanzania.  
+Model type: Agent-based (individual-based) model (OpenMalaria).
 
 **[Application of mathematical modelling to inform national malaria intervention planning in Nigeria](https://doi.org/10.1186/s12936-023-04563-w)**  
 Ozodiegwu et al. (2023). *Malaria Journal*.  
-Setting: Nigeria.
-
-**[The public health impact and cost-effectiveness of the R21/Matrix-M malaria vaccine: a mathematical modelling study](https://doi.org/10.1016/S1473-3099(23)00816-2)**  
-Schmit et al. (2024). *The Lancet Infectious Diseases*.  
-Setting: Sub-Saharan African transmission settings, using trial data from Burkina Faso.
+Setting: Nigeria.  
+Model type: Agent-based model (EMOD).
 
 </details>
 
@@ -109,20 +95,12 @@ Setting: Angola and DR Congo (Kinshasa).
 
 **[Forecasting the effectiveness of indoor residual spraying for reducing dengue burden](https://doi.org/10.1371/journal.pntd.0006570)**  
 Hladish et al. (2018). *PLOS Neglected Tropical Diseases*.  
-Setting: Yucatán, Mexico.
-
-<!-- DOI: 10.1016/S2542-5196(24)00272-9 -->
-**[Dengue virus importation risks in Africa: a modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11649930/)**  
-Poongavanan et al. (2024). *The Lancet Planetary Health*.  
-Setting: Africa (multi-country).
+Setting: Yucatán, Mexico.  
+Model type: Agent-based model.
 
 **[Mathematical modeling of the 2023 dengue outbreak in the Centre Region of Burkina Faso: Parameter estimation and assessment of control strategies](https://doi.org/10.3934/mbe.2026003)**  
 Tinde et al. (2026). *Mathematical Biosciences and Engineering*.  
 Setting: Centre Region, Burkina Faso.
-
-**[Probabilistic forecasting of monthly dengue cases using epidemiological and climate signals: A BiLSTM-Negative Binomial Model versus Mechanistic and Count-Model Baselines](https://doi.org/10.1371/journal.pgph.0005404)**  
-Sesay et al. (2026). *PLOS Global Public Health*.  
-Setting: Freetown, Sierra Leone.
 
 </details>
 
@@ -146,10 +124,11 @@ Setting: African meningitis belt.
 <!-- DOI: 10.1098/rsif.2007.1038 -->
 **[Time is of the essence: exploring a measles outbreak response vaccination in Niamey, Niger](https://pmc.ncbi.nlm.nih.gov/articles/PMC2605500/)**  
 Grais et al. (2008). *Journal of the Royal Society Interface*.  
-Setting: Niamey, Niger.
+Setting: Niamey, Niger.  
+Model type: Agent-based (individual-based) model.
 
 <!-- DOI: 10.1038/nature06509 -->
-**[The dynamics of measles in sub-Saharan Africa](https://scienceportal.msf.org/assets/dynamics-measles-sub-saharan-africa)**  
+**[The dynamics of measles in sub-Saharan Africa](https://www.nature.com/articles/nature06509)**  
 Ferrari et al. (2008). *Nature*.  
 Setting: Niger.
 
@@ -162,19 +141,6 @@ Setting: Afghanistan, Burkina Faso, Ethiopia, India (including Bihar and Uttar P
 Lessler et al. (2016). *PLOS Medicine*.  
 Setting: Simulated settings reflecting Nepal, Niger, Yemen and Zambia.
 
-**[The geography of measles vaccination in the African Great Lakes region](https://doi.org/10.1038/ncomms15585)**  
-Takahashi et al. (2017). *Nature Communications*.  
-Setting: Burundi, Democratic Republic of the Congo, Kenya, Malawi, Mozambique, Rwanda, Tanzania, Uganda, Zambia and Zimbabwe.
-
-**[Sub-national variation in measles vaccine coverage and outbreak risk: a case study from a 2010 outbreak in Malawi](https://doi.org/10.1186/s12889-018-5628-x)**  
-Kundrick et al. (2018). *BMC Public Health*.  
-Setting: Malawi.
-
-<!-- DOI: 10.1016/j.vaccine.2018.12.012 -->
-**[Characterizing the impact of spatial clustering of susceptibility for measles elimination](https://pmc.ncbi.nlm.nih.gov/articles/PMC6348711/)**  
-Truelove et al. (2019). *Vaccine*.  
-Setting: Simulated populations, with an application to Tanzania.
-
 <!-- DOI: 10.1016/j.epidem.2022.100647 -->
 **[Impact of disruptions to routine vaccination programs, quantifying burden of measles, and mapping targeted supplementary immunization activities](https://pmc.ncbi.nlm.nih.gov/articles/PMC9742850/)**  
 Kostandova et al. (2022). *Epidemics*.  
@@ -186,7 +152,8 @@ Setting: Somalia.
 
 **[Optimal Timing Regularly Outperforms Higher Coverage in Preventative Measles Supplementary Immunization Campaigns](https://doi.org/10.3390/vaccines12070820)**  
 Rosenfeld et al. (2024). *Vaccines*.  
-Setting: Simulated high-burden settings using Nigerian age-specific mortality, with global campaign timing data.
+Setting: Simulated high-burden settings using Nigerian age-specific mortality, with global campaign timing data.  
+Model type: Agent-based model (EMOD).
 
 **[Fitting dynamic measles models to subnational case notification data from Ethiopia: Methodological challenges and key considerations](https://doi.org/10.1371/journal.pcbi.1012922)**  
 Sbarra et al. (2025). *PLOS Computational Biology*.  
@@ -323,11 +290,13 @@ Setting: Simulated endemic settings; not country-specific.
 
 **[Sampling strategies for monitoring and evaluation of morbidity targets for soil-transmitted helminths](https://doi.org/10.1371/journal.pntd.0007514)**  
 Giardina et al. (2019). *PLOS Neglected Tropical Diseases*.  
-Setting: Simulated endemic districts; not country-specific.
+Setting: Simulated endemic districts; not country-specific.  
+Model type: Two agent-based (individual-based) models.
 
 **[Modelling the impact of COVID-19-related control programme interruptions on progress towards the WHO 2030 target for soil-transmitted helminths](https://doi.org/10.1093/trstmh/traa156)**  
 Malizia et al. (2021). *Transactions of the Royal Society of Tropical Medicine and Hygiene*.  
-Setting: Simulated moderate- and high-endemicity settings; not country-specific.
+Setting: Simulated moderate- and high-endemicity settings; not country-specific.  
+Model type: Two agent-based (individual-based) models.
 
 </details>
 
@@ -429,6 +398,25 @@ Setting: Guinea, Liberia and Sierra Leone.
 **[Key data for outbreak evaluation: building on the Ebola experience](https://pmc.ncbi.nlm.nih.gov/articles/PMC5394647/)**  
 Cori et al. (2017). *Philosophical Transactions of the Royal Society B: Biological Sciences*.  
 Setting: West Africa (2013–2016 Ebola epidemic).
+
+</details>
+
+<details>
+<summary>Spatial risk and immunity mapping</summary>
+
+**[The geography of measles vaccination in the African Great Lakes region](https://doi.org/10.1038/ncomms15585)**  
+Takahashi et al. (2017). *Nature Communications*.  
+Setting: Burundi, Democratic Republic of the Congo, Kenya, Malawi, Mozambique, Rwanda, Tanzania, Uganda, Zambia and Zimbabwe.
+
+**[Sub-national variation in measles vaccine coverage and outbreak risk: a case study from a 2010 outbreak in Malawi](https://doi.org/10.1186/s12889-018-5628-x)**  
+Kundrick et al. (2018). *BMC Public Health*.  
+Setting: Malawi.
+
+<!-- DOI: 10.1016/j.vaccine.2018.12.012 -->
+**[Characterizing the impact of spatial clustering of susceptibility for measles elimination](https://pmc.ncbi.nlm.nih.gov/articles/PMC6348711/)**  
+Truelove et al. (2019). *Vaccine*.  
+Setting: Simulated populations, with an application to Tanzania.  
+Model type: Includes agent-based simulations alongside analytical and homogeneous-mixing SIR models.
 
 </details>
 
