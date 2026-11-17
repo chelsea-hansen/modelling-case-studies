@@ -40,6 +40,11 @@ Setting: Guinea, Liberia and Sierra Leone.
 D’Silva and Eisenberg (2017). *Journal of Theoretical Biology*.  
 Setting: Guinea, Liberia and Sierra Leone.
 
+<!-- DOI: 10.1126/science.aej4586 -->
+**[Early epidemiological and spatial assessment of the Bundibugyo virus outbreak 2026](https://www.science.org/doi/10.1126/science.aej4586)**  
+Ebengo et al. (2026). *Science*.  
+Setting: Ituri province, Democratic Republic of the Congo.
+
 </details>
 
 <details>
