@@ -387,6 +387,276 @@ Setting: Rural and urban communities, South Africa.
 </details>
 
 <details>
+<summary><strong>Pneumococcal disease</strong></summary>
+
+Links lead to the full text where available or to the published article’s abstract.
+
+<details>
+<summary>Trials and clinical studies</summary>
+
+**[Immunogenicity of a reduced 1 + 1 schedule of 13-valent pneumococcal conjugate vaccine in UK infants: a randomised controlled trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC5805912/)**  
+Goldblatt et al. (2018). *The Lancet Infectious Diseases*.  
+Setting: United Kingdom.
+
+**[Immunogenicity and Reactogenicity of 13-Valent Pneumococcal Conjugate Vaccine Among Infants, Toddlers, and Children in Western Burkina Faso: Results From a Clinical Trial of Alternative Immunization Schedules](https://pubmed.ncbi.nlm.nih.gov/30299491/)**  
+Moïsi et al. (2019). *Journal of the Pediatric Infectious Diseases Society*.  
+Setting: Western Burkina Faso.
+
+**[Immunogenicity of a single-dose compared with a two-dose primary series followed by a booster dose of ten-valent or 13-valent pneumococcal conjugate vaccine in South African children: an open-label, randomised, non-inferiority trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC7689288/)**  
+Madhi et al. (2020). *The Lancet Infectious Diseases*.  
+Setting: South Africa.
+
+**[Effect of a 2+1 schedule of ten-valent versus 13-valent pneumococcal conjugate vaccine on pneumococcal carriage: Results from a randomised controlled trial in Vietnam](https://www.sciencedirect.com/science/article/pii/S0264410X21002231)**  
+Temple et al. (2021). *Vaccine*.  
+Setting: Ho Chi Minh City, Viet Nam.
+
+**[Pneumococcal carriage following PCV13 delivered as one primary and one booster dose (1 + 1) compared to two primary doses and a booster (2 + 1) in UK infants](https://pubmed.ncbi.nlm.nih.gov/37045683/)**  
+Goldblatt et al. (2023). *Vaccine*.  
+Setting: United Kingdom.
+
+**[Single priming and booster dose of ten-valent and 13-valent pneumococcal conjugate vaccines and Streptococcus pneumoniae colonisation in children in South Africa: a single-centre, open-label, randomised trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC10127219/)**  
+Olwagen et al. (2023). *The Lancet Child & Adolescent Health*.  
+Setting: South Africa.
+
+**[Effect of reduced two-dose (1+1) schedule of 10 and 13-valent pneumococcal conjugate vaccines (Synflorix™ and Prevenar13^{TM)}) on nasopharyngeal carriage and serotype-specific immune response in the first two years of life: Results from an open-labelled randomized controlled trial in Indian children](https://pubmed.ncbi.nlm.nih.gov/37045679/)**  
+Kawade et al. (2023). *Vaccine*.  
+Setting: India.
+
+**[Effect of different schedules of ten-valent pneumococcal conjugate vaccine on pneumococcal carriage in Vietnamese infants: results from a randomised controlled trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9918756/)**  
+Smith-Vaughan et al. (2023). *The Lancet Regional Health – Western Pacific*.  
+Setting: Ho Chi Minh City, Viet Nam.
+
+**[Efficacy against pneumococcal carriage and the immunogenicity of reduced-dose (0 + 1 and 1 + 1) PCV10 and PCV13 schedules in Ho Chi Minh City, Viet Nam: a parallel, single-blind, randomised controlled trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC10371874/)**  
+Temple et al. (2023). *The Lancet Infectious Diseases*.  
+Setting: Ho Chi Minh City, Viet Nam.
+
+**[Progress towards reduced-dose pneumococcal vaccine schedules for children in Africa](https://archive.lstmed.ac.uk/22231/1/Kwambana-Adams_2023_Progress%20towards%20reduced-dose%20pneumococcal%20vaccine%20schedules%20for%20children%20in%20Africa.pdf)**  
+Kwambana-Adams and Iroh Tam (2023). *The Lancet Child & Adolescent Health*.  
+Setting: Sub-Saharan Africa; commentary.
+
+**[Invasive pneumococcal disease 3 years after introduction of a reduced 1 + 1 infant 13-valent pneumococcal conjugate vaccine immunisation schedule in England: a prospective national observational surveillance study](https://openaccess.sgul.ac.uk/id/eprint/116674/1/1-s2.0-S1473309923007065-main.pdf)**  
+Bertran et al. (2024). *The Lancet Infectious Diseases*.  
+Setting: England.
+
+**[Single priming and a booster dose of 10-valent and 13-valent pneumococcal conjugate vaccine (PCV) maintains suppression of vaccine serotype colonization in South African children at 3, 4, and 5 years of age: a single-centre, open-labelled, randomized trial](https://pubmed.ncbi.nlm.nih.gov/39417218/)**  
+Olwagen et al. (2024). *Expert Review of Vaccines*.  
+Setting: South Africa.
+
+**[Effect of a Reduced PCV10 Dose Schedule on Pneumococcal Carriage in Vietnam](https://doi.org/10.1056/NEJMoa2400007)**  
+Yoshida et al. (2024). *The New England Journal of Medicine*.  
+Setting: Nha Trang, Viet Nam.
+
+**[Fractional Doses of Pneumococcal Conjugate Vaccine — A Noninferiority Trial](https://pubmed.ncbi.nlm.nih.gov/39330966/)**  
+Gallagher et al. (2024). *The New England Journal of Medicine*.  
+Setting: Kenya.
+
+**[Will two doses of pneumococcal conjugate vaccine be enough?](https://pubmed.ncbi.nlm.nih.gov/38310907/)**  
+Russell and Chokephaibulkit (2024). *The Lancet Infectious Diseases*.  
+Setting: England; commentary.
+
+**[Effect of mass campaigns with full and fractional doses of pneumococcal conjugate vaccine (Pneumosil) on the reduction of nasopharyngeal pneumococcal carriage in Niger: a three-arm, open-label, cluster-randomised trial](https://pubmed.ncbi.nlm.nih.gov/39798587/)**  
+Coldiron et al. (2025). *The Lancet Infectious Diseases*.  
+Setting: Niger.
+
+**[Sustained and indirect effects of PCV10 reduced-dose schedules on pneumococcal carriage in Viet Nam: a long-term follow-up of a cluster-randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/42202846/)**  
+Quilty et al. (2026). *The Lancet Infectious Diseases*.  
+Setting: Nha Trang, Viet Nam.
+
+**[Determining the dose-response relationship for pneumococcal conjugate vaccines: a nested analysis of the fractional dose PCV trial](https://pubmed.ncbi.nlm.nih.gov/41500002/)**  
+Martinez-de-Albeniz et al. (2026). *Vaccine*.  
+Setting: Kenya.
+
+**[Safety and coverage of Pneumosil pneumococcal polysaccharide conjugate vaccine (10-valent PCV) in a camp for internally displaced persons in Somaliland](https://www.sciencedirect.com/science/article/pii/S0264410X25012897)**  
+McGowan et al. (2026). *Vaccine*.  
+Setting: Digaale camp, Somaliland.
+
+</details>
+
+<details>
+<summary>Modelling studies</summary>
+
+**[Cost effectiveness of pneumococcal vaccination among Dutch infants: economic analysis of the seven valent pneumococcal conjugated vaccine and forecast for the 10 valent and 13 valent vaccines](https://www.bmj.com/content/340/bmj.c2509)**  
+Rozenbaum et al. (2010). *BMJ*.  
+Setting: Netherlands.  
+Model type: Economic model.
+
+**[The Potential for Reducing the Number of Pneumococcal Conjugate Vaccine Doses While Sustaining Herd Immunity in High-Income Countries](https://pmc.ncbi.nlm.nih.gov/articles/PMC4461163/)**  
+Flasche et al. (2015). *PLOS Medicine*.  
+Setting: High-income countries.
+
+**[Modeling pneumococcal nasopharyngeal acquisition as a function of anticapsular serum antibody concentrations after pneumococcal conjugate vaccine administration](https://www.sciencedirect.com/science/article/pii/S0264410X16305552)**  
+Dagan et al. (2016). *Vaccine*.  
+Setting: Israel.  
+Model type: Antibody concentration and carriage acquisition model.
+
+**[Assessing the efficiency of catch-up campaigns for the introduction of pneumococcal conjugate vaccine: a modelling study based on data from PCV10 introduction in Kilifi, Kenya](https://pmc.ncbi.nlm.nih.gov/articles/PMC5463405/)**  
+Flasche et al. (2017). *BMC Medicine*.  
+Setting: Kilifi, Kenya.  
+Model type: Dynamic transmission model.
+
+**[Sustained reduction in vaccine-type invasive pneumococcal disease despite waning effects of a catch-up campaign in Kilifi, Kenya: A mathematical model based on pre-vaccination data](https://pmc.ncbi.nlm.nih.gov/articles/PMC5571446/)**  
+Ojal et al. (2017). *Vaccine*.  
+Setting: Kilifi, Kenya.  
+Model type: Age-structured compartmental transmission model.
+
+**[Geographic variation in pneumococcal vaccine efficacy estimated from dynamic modeling of epidemiological data post-PCV7](https://pmc.ncbi.nlm.nih.gov/articles/PMC5468270/)**  
+Gjini (2017). *Scientific Reports*.  
+Setting: Multiple countries.  
+Model type: Bayesian dynamic transmission model.
+
+**[Dynamic transmission modelling to address infant pneumococcal conjugate vaccine schedule modifications in the UK](https://pmc.ncbi.nlm.nih.gov/articles/PMC9506701/)**  
+Wasserman et al. (2018). *Epidemiology & Infection*.  
+Setting: United Kingdom.  
+Model type: Dynamic transmission model.
+
+**[Predicting the impact of pneumococcal conjugate vaccine programme options in Vietnam](https://pmc.ncbi.nlm.nih.gov/articles/PMC6149911/)**  
+Le Polain de Waroux et al. (2018). *Human Vaccines & Immunotherapeutics*.  
+Setting: Nha Trang, Viet Nam.  
+Model type: Age-structured dynamic transmission model.
+
+**[Serotype-Specific Correlates of Protection for Pneumococcal Carriage: An Analysis of Immunity in 19 Countries](https://doi.org/10.1093/cid/cix895)**  
+Voysey et al. (2018). *Clinical Infectious Diseases*.  
+Setting: Infant immunogenicity studies in 19 countries.
+
+**[Estimated impact of revising the 13-valent pneumococcal conjugate vaccine schedule from 2+1 to 1+1 in England and Wales: A modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6608946/)**  
+Choi et al. (2019). *PLOS Medicine*.  
+Setting: England and Wales.  
+Model type: Age-structured dynamic transmission model.
+
+**[Estimating the contribution of different age strata to vaccine serotype pneumococcal transmission in the pre vaccine era: a modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7285529/)**  
+Flasche et al. (2020). *BMC Medicine*.  
+Setting: England and Wales, Finland, Kenya and Viet Nam.  
+Model type: Age-structured dynamic transmission models.
+
+**[Impact of COVID-19 social distancing on future invasive pneumococcal disease in England and Wales](https://bmjopen.bmj.com/content/11/9/e045380)**  
+Choi and Miller (2021). *BMJ Open*.  
+Setting: England and Wales.  
+Model type: Dynamic transmission model.
+
+**[Estimating the Cost-Effectiveness of Switching to Higher-Valency Pediatric Pneumococcal Conjugate Vaccines in the United Kingdom](https://pubmed.ncbi.nlm.nih.gov/37514984/)**  
+Wilson et al. (2023). *Vaccines*.  
+Setting: United Kingdom.  
+Model type: Dynamic transmission and cost-effectiveness model.
+
+**[Potential impact of replacing the 13-valent pneumococcal conjugate vaccine with 15-valent or 20-valent pneumococcal conjugate vaccine in the 1 + 1 infant schedule in England: a modelling study](https://pubmed.ncbi.nlm.nih.gov/39153492/)**  
+Choi et al. (2024). *The Lancet Public Health*.  
+Setting: England.  
+Model type: Age-structured compartmental transmission model.
+
+**[Estimating the Serotype-Specific Association Between the Concentration of Vaccine-Induced Serum Antibodies and Protection Against Pneumococcal Colonization](https://pmc.ncbi.nlm.nih.gov/articles/PMC12308679/)**  
+Wong et al. (2025). *The Journal of Infectious Diseases*.  
+Setting: Israel and data from comparative PCV trials.  
+Model type: Hierarchical Bayesian model.
+
+**[Effectiveness of pneumococcal vaccination campaigns in humanitarian settings: A modelling study](https://doi.org/10.1371/journal.pmed.1004768)**  
+van Zandvoort et al. (2026). *PLOS Medicine*.  
+Setting: Digaale camp, Somaliland.  
+Model type: Dynamic transmission model accounting for migration.
+
+**[Projected health and economic impact of PCV20 vaccination in UK children: a dynamic transmission model](https://doi.org/10.1080/14760584.2026.2696882)**  
+Warren et al. (2026). *Expert Review of Vaccines*.  
+Setting: United Kingdom.  
+Model type: Dynamic transmission and economic model.
+
+</details>
+
+<details>
+<summary>Interaction with RSV</summary>
+
+**[A role for Streptococcus pneumoniae in virus-associated pneumonia](https://pubmed.ncbi.nlm.nih.gov/15247911/)**  
+Madhi and Klugman (2004). *Nature Medicine*.  
+Setting: South Africa.
+
+**[Influence of pneumococcal vaccines and RSV on alveolar pneumonia in Israel](https://wwwnc.cdc.gov/eid/article/19/7/12-1625_article)**  
+Weinberger et al. (2013). *Emerging Infectious Diseases*.  
+Setting: Israel.  
+Model type: Age-stratified time-series analysis.
+
+**[Seasonal drivers of pneumococcal disease incidence: impact of bacterial carriage and viral activity](https://pubmed.ncbi.nlm.nih.gov/24190895/)**  
+Weinberger et al. (2014). *Clinical Infectious Diseases*.  
+Setting: Israel.  
+Model type: Seasonal regression model.
+
+**[Association between respiratory syncytial virus activity and pneumococcal disease in infants: a time series analysis of US hospitalization data](https://pmc.ncbi.nlm.nih.gov/articles/PMC4285401/)**  
+Weinberger et al. (2015). *PLOS Medicine*.  
+Setting: United States.  
+Model type: Time-series regression model.
+
+**[High pneumococcal density correlates with more mucosal inflammation and reduced respiratory syncytial virus disease severity in infants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4794819/)**  
+Vissers et al. (2016). *BMC Infectious Diseases*.  
+Setting: Netherlands.
+
+**[Streptococcus pneumoniae colonization of the nasopharynx is associated with increased severity during respiratory syncytial virus infection in young children](https://pmc.ncbi.nlm.nih.gov/articles/PMC7169064/)**  
+Brealey et al. (2018). *Respirology*.  
+Setting: Brisbane, Australia.
+
+**[Unraveling the seasonal epidemiology of pneumococcus](https://pmc.ncbi.nlm.nih.gov/articles/PMC6358716/)**  
+Domenech de Cellès et al. (2019). *Proceedings of the National Academy of Sciences*.  
+Setting: France.  
+Model type: Dynamic carriage and disease model.
+
+**[Infant Pneumococcal Carriage During Influenza, RSV, and hMPV Respiratory Illness Within a Maternal Influenza Immunization Trial](https://academic.oup.com/jid/article/220/6/956/5485855)**  
+Murray et al. (2019). *The Journal of Infectious Diseases*.  
+Setting: Nepal.
+
+**[Association of Nonpharmaceutical Interventions During the COVID-19 Pandemic With Invasive Pneumococcal Disease, Pneumococcal Carriage, and Respiratory Viral Infections Among Children in France](https://pmc.ncbi.nlm.nih.gov/articles/PMC9240903/)**  
+Rybak et al. (2022). *JAMA Network Open*.  
+Setting: France.  
+Model type: Interrupted time-series analysis.
+
+**[Nasopharyngeal Codetection of Haemophilus influenzae and Streptococcus pneumoniae Shapes Respiratory Syncytial Virus Disease Outcomes in Children](https://pubmed.ncbi.nlm.nih.gov/34543409/)**  
+Díaz-Díaz et al. (2022). *The Journal of Infectious Diseases*.  
+Setting: United States.
+
+**[Increase of invasive pneumococcal disease in children temporally associated with RSV outbreak in Quebec: a time-series analysis](https://pubmed.ncbi.nlm.nih.gov/36852331/)**  
+Ouldali et al. (2023). *The Lancet Regional Health – Americas*.  
+Setting: Quebec, Canada.  
+Model type: Age-stratified time-series analysis.
+
+**[Pneumococcal Conjugate Vaccines Are Protective Against Respiratory Syncytial Virus Hospitalizations in Infants: A Population-Based Observational Study](https://pubmed.ncbi.nlm.nih.gov/37125230/)**  
+Le et al. (2023). *Open Forum Infectious Diseases*.  
+Setting: Australia.
+
+**[Bivalent Prefusion F Vaccine in Pregnancy to Prevent RSV Illness in Infants](https://doi.org/10.1056/NEJMoa2216480)**  
+Kampmann et al. (2023). *The New England Journal of Medicine*.  
+Setting: Multicountry phase 3 trial.  
+See also the MATISSE [final analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/).
+
+**[Age-Specific Resurgence in Invasive Pneumococcal Disease Incidence in the COVID-19 Pandemic Era and Its Association With Respiratory Virus and Pneumococcal Carriage Dynamics: A Time-Series Analysis](https://academic.oup.com/cid/article/78/4/855/7459864)**  
+Rybak et al. (2024). *Clinical Infectious Diseases*.  
+Setting: France.  
+Model type: Interrupted time-series analysis.
+
+**[Interactions between respiratory syncytial virus and Streptococcus pneumoniae in the pathogenesis of childhood respiratory infections: a systematic review](https://pubmed.ncbi.nlm.nih.gov/38991585/)**  
+Besteman et al. (2024). *The Lancet Respiratory Medicine*.  
+Setting: Multiple countries; systematic review.
+
+**[Targeted metagenomics reveals association between severity and pathogen co-detection in infants with respiratory syncytial virus](https://doi.org/10.1038/s41467-024-46648-3)**  
+Lin et al. (2024). *Nature Communications*.  
+Setting: Spain, United Kingdom and the Netherlands.
+
+**[Respiratory Syncytial Virus Shapes Serotype-Specific Invasive Pneumococcal Disease Dynamics in Children](https://doi.org/10.1093/infdis/jiag401)**  
+Fafi et al. (2026). *The Journal of Infectious Diseases*.  
+Setting: France.
+
+**[Association between seasonal respiratory virus activity and invasive pneumococcal disease in central Ontario, Canada](https://pmc.ncbi.nlm.nih.gov/articles/PMC12911223/)**  
+Simmons et al. (2026). *BMC Infectious Diseases*.  
+Setting: Central Ontario, Canada.  
+Model type: Multivirus regression model.
+
+**[Decline in Community-Acquired Alveolar Pneumonia Positive for Respiratory Syncytial Virus in Hospitalized Children Following Implementation of Pneumococcal Conjugate Vaccine (PCV) in Israel](https://pubmed.ncbi.nlm.nih.gov/40052957/)**  
+Dagan et al. (2026). *Clinical Infectious Diseases*.  
+Setting: Israel.
+
+**[Effectiveness of nirsevimab immunisation on invasive pneumococcal disease in children nationwide in France: an observational cohort study](https://pubmed.ncbi.nlm.nih.gov/42480569/)**  
+Fafi et al. (2026). *The Lancet Infectious Diseases*.  
+Setting: France.
+
+</details>
+
+</details>
+
+<details>
 <summary><strong>Modelling and surveillance methods</strong></summary>
 
 Methods supporting infectious disease surveillance and modelling across pathogens, including statistical approaches that complement transmission models.
