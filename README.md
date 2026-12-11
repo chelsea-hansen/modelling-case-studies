@@ -1,10 +1,8 @@
 # Modelling for Public Health Decision-Making
 
-A growing collection of open access papers showing how infectious disease transmission modelling can inform public health decisions, organised by disease family and pathogen. The collection prioritises studies from sub-Saharan Africa, both other locations are included where helpful.
+A growing collection of open access papers showing how infectious disease transmission modelling can inform public health decisions, organised by disease family and pathogen. The collection prioritises studies from sub-Saharan Africa, but other locations are included where helpful.
 
 Paper titles link to full texts that can be read without payment or institutional access. Reuse rights vary by paper. Methods papers are grouped separately by topic.
-
-[Suggest a paper](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) using the submission form (GitHub sign-in required). Submissions are reviewed before appearing in the collection.
 
 <details>
 <summary><strong>Viral haemorrhagic fevers</strong></summary>
@@ -693,6 +691,11 @@ Truelove et al. (2019). *Vaccine*.
 Setting: Simulated populations, with an application to Tanzania.  
 Model type: Includes agent-based simulations alongside analytical and homogeneous-mixing SIR models.
 
+<!-- DOI: 10.1016/j.langlo.2026.104091 -->
+**[Progress towards the elimination of transmission of Trypanosoma brucei gambiense in the Democratic Republic of the Congo: a 25-year spatiotemporal analysis of national surveillance data](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00257-3/fulltext)**  
+Miaka et al. (2026). *The Lancet Global Health*.  
+Setting: Democratic Republic of the Congo.
+
 </details>
 
 <details>
@@ -769,27 +772,3 @@ Setting: General forecasting methods, illustrated with United States COVID-19 fo
 </details>
 
 </details>
-
----
-
-## Adding a paper
-
-[Use the submission form](https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml) to paste a publication link, select a disease or methods topic, and enter the title, authors, year, journal and setting. Include a freely accessible full-text link if the publication link is paywalled. A proposed README addition is prepared automatically for curator review; the public list changes only when the curator accepts it. A GitHub account is required, but repository editing access is not. If the topic is not listed, [open a general issue](https://github.com/chelsea-hansen/modelling-case-studies/issues/new) to suggest a new section.
-
-Only suggest published journal articles with a legally available full text that readers can access without payment or institutional sign-in. Preprints are generally excluded; the Kleynhans influenza study is included as an explicitly labelled curator-selected exception. For disease sections, select transmission modelling studies addressing a concrete public health decision; economic evaluations without a transmission model are outside the scope of the case-study collection. Methods papers may cover statistical approaches supporting infectious disease surveillance and modelling. Check for duplicates before submitting. See the [submission setup guide](docs/submissions.md) for maintainer instructions.
-
-To add a paper manually:
-
-Open `README.md` in GitHub (pencil icon) or RStudio, find the appropriate pathogen or methods topic, and paste the following three lines immediately above its `</details>` closing tag. Replace the sample information:
-
-```markdown
-**[Full paper title](https://doi.org/DOI-HERE)**  
-First author et al. (Year). *Journal name*.  
-Setting: Country / location.
-```
-
-The two spaces at the end of the first two lines create line breaks on GitHub. To add another pathogen, copy an existing `<details>` / `<summary>` / `</details>` block inside the relevant disease family.
-
-Use a publisher open access link or a legal repository full-text link for the title. If using a repository link, preserve the DOI in an HTML comment above the entry: `<!-- DOI: 10.xxxx/example -->`.
-
-> **Note:** This is a working reading list, not a systematic review. Publication details, study settings and full-text access were reviewed on 26 October 2026, with further additions reviewed on 5 November 2026; see the [access review](docs/open-access-review.md). The original Fung and Codeço papers are retained as methodological background from the course reading list.

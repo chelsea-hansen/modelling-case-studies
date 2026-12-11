@@ -357,14 +357,11 @@ display: none;
 <p>A growing collection of open access papers showing how infectious
 disease transmission modelling can inform public health decisions,
 organised by disease family and pathogen. The collection prioritises
-studies from sub-Saharan Africa, both other locations are included where
+studies from sub-Saharan Africa, but other locations are included where
 helpful.</p>
 <p>Paper titles link to full texts that can be read without payment or
 institutional access. Reuse rights vary by paper. Methods papers are
 grouped separately by topic.</p>
-<p><a href="https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml">Suggest
-a paper</a> using the submission form (GitHub sign-in required).
-Submissions are reviewed before appearing in the collection.</p>
 <details>
 <summary>
 <strong>Viral haemorrhagic fevers</strong>
@@ -1247,6 +1244,13 @@ Truelove et al. (2019). <em>Vaccine</em>.<br />
 Setting: Simulated populations, with an application to Tanzania.<br />
 Model type: Includes agent-based simulations alongside analytical and
 homogeneous-mixing SIR models.</p>
+<!-- DOI: 10.1016/j.langlo.2026.104091 -->
+<p><strong><a href="https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00257-3/fulltext">Progress
+towards the elimination of transmission of Trypanosoma brucei gambiense
+in the Democratic Republic of the Congo: a 25-year spatiotemporal
+analysis of national surveillance data</a></strong><br />
+Miaka et al. (2026). <em>The Lancet Global Health</em>.<br />
+Setting: Democratic Republic of the Congo.</p>
 </details>
 <details>
 <summary>
@@ -1338,55 +1342,6 @@ Setting: General forecasting methods, illustrated with United States
 COVID-19 forecasts.</p>
 </details>
 </details>
-<hr />
-<div id="adding-a-paper" class="section level2">
-<h2>Adding a paper</h2>
-<p><a href="https://github.com/chelsea-hansen/modelling-case-studies/issues/new?template=paper-submission.yml">Use
-the submission form</a> to paste a publication link, select a disease or
-methods topic, and enter the title, authors, year, journal and setting.
-Include a freely accessible full-text link if the publication link is
-paywalled. A proposed README addition is prepared automatically for
-curator review; the public list changes only when the curator accepts
-it. A GitHub account is required, but repository editing access is not.
-If the topic is not listed, <a href="https://github.com/chelsea-hansen/modelling-case-studies/issues/new">open
-a general issue</a> to suggest a new section.</p>
-<p>Only suggest published journal articles with a legally available full
-text that readers can access without payment or institutional sign-in.
-Preprints are generally excluded; the Kleynhans influenza study is
-included as an explicitly labelled curator-selected exception. For
-disease sections, select transmission modelling studies addressing a
-concrete public health decision; economic evaluations without a
-transmission model are outside the scope of the case-study collection.
-Methods papers may cover statistical approaches supporting infectious
-disease surveillance and modelling. Check for duplicates before
-submitting. See the <a href="docs/submissions.md">submission setup
-guide</a> for maintainer instructions.</p>
-<p>To add a paper manually:</p>
-<p>Open <code>README.md</code> in GitHub (pencil icon) or RStudio, find
-the appropriate pathogen or methods topic, and paste the following three
-lines immediately above its <code>&lt;/details&gt;</code> closing tag.
-Replace the sample information:</p>
-<pre class="markdown"><code>**[Full paper title](https://doi.org/DOI-HERE)**  
-First author et al. (Year). *Journal name*.  
-Setting: Country / location.</code></pre>
-<p>The two spaces at the end of the first two lines create line breaks
-on GitHub. To add another pathogen, copy an existing
-<code>&lt;details&gt;</code> / <code>&lt;summary&gt;</code> /
-<code>&lt;/details&gt;</code> block inside the relevant disease
-family.</p>
-<p>Use a publisher open access link or a legal repository full-text link
-for the title. If using a repository link, preserve the DOI in an HTML
-comment above the entry:
-<code>&lt;!-- DOI: 10.xxxx/example --&gt;</code>.</p>
-<blockquote>
-<p><strong>Note:</strong> This is a working reading list, not a
-systematic review. Publication details, study settings and full-text
-access were reviewed on 26 October 2026, with further additions reviewed
-on 5 November 2026; see the <a href="docs/open-access-review.md">access
-review</a>. The original Fung and Codeço papers are retained as
-methodological background from the course reading list.</p>
-</blockquote>
-</div>
 </div>
 
 
